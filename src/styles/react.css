@@ -42,3 +42,11 @@ html body #main .sm-offline-status{position:relative;display:flex;align-items:ce
 .sm-search-empty{font-size:.84rem;color:#536e61;line-height:1.6}
 @media(min-width:768px){html body #main .sm-offline-status{width:calc(100% - 48px)}html body #main .sm-offline-status.is-compact{width:100%}}
 @media(max-width:480px){.sm-search-dialog{max-height:88dvh;padding:20px 16px!important}.sm-search-categories{gap:6px}.sm-search-categories button{padding:7px 9px}.sm-search-dialog .sm-react-search-results{max-height:35dvh}.sm-offline-summary strong{font-size:.78rem}}
+
+html body .app #main .arabic{font-size:calc(clamp(1.75rem,4vw,2.1rem) * var(--sm-arabic-scale,1))!important;overflow-wrap:anywhere}
+.sm-arabic-control{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:16px 0;padding:12px;border:1px solid #cbd8cf;border-radius:12px}
+.sm-arabic-control span{flex:1 1 130px}.sm-arabic-control button,.sm-personal-checklist li button{padding:10px;min-height:44px;border:1px solid #a5bbae;border-radius:8px;background:transparent;color:inherit;cursor:pointer}
+.sm-arabic-control output{min-width:44px;text-align:center}.sm-arabic-control button:disabled{opacity:.45}.sm-arabic-control small{flex-basis:100%}
+html body #main .sm-resume{display:block;width:100%;white-space:normal;margin:16px 0;text-align:left;overflow-wrap:anywhere}
+.sm-personal-checklist{margin:24px 0}.sm-personal-add{display:flex;gap:8px;align-items:center;margin-top:8px}.sm-personal-add input{min-width:0;flex:1;margin:0}.sm-personal-add button{flex-shrink:0}
+.sm-personal-checklist ul{padding:0;list-style:none}.sm-personal-checklist li{display:flex;gap:10px;align-items:center;border-bottom:1px solid #cbd8cf;padding:12px 0}.sm-personal-checklist li label{display:flex;align-items:center;gap:10px;flex:1;min-width:0}.sm-personal-checklist li span{overflow-wrap:anywhere}.sm-personal-checklist input[type=checkbox]{width:22px;height:22px;flex-shrink:0}

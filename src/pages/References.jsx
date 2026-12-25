@@ -9,14 +9,29 @@ import Html from '../components/Html';
 export function Checklist() {
   const {t} = useApp();
   const [done, setDone] = useState(() => readJSON('sm-phase-checks', [], value => Array.isArray(value) && value.every(i => Number.isInteger(i) && i >= 0 && i < data.phaseChecklist.length)));
+  const [personal, setPersonal] = useState(() => readJSON('sm-personal-checklist', [], value => Array.isArray(value) && value.length <= 100 && value.every(item => item && typeof item.id === 'string' && typeof item.text === 'string' && item.text.trim().length > 0 && item.text.length <= 120 && typeof item.done === 'boolean') && new Set(value.map(item => item.id)).size === value.length));
+  const [text, setText] = useState('');
+  const [message, setMessage] = useState('');
+  const {language} = useApp();
+  const labels = {ms: ['Checklist peribadi', 'Tambah barang atau persediaan sendiri', 'Tambah', 'Padam', 'Item ini sudah ada.', 'Maksimum 100 item peribadi.', 'Disimpan pada peranti dan pelayar ini sahaja.'], en: ['Personal checklist', 'Add your own item or preparation', 'Add', 'Delete', 'This item already exists.', 'Maximum 100 personal items.', 'Saved on this device and browser only.'], id: ['Checklist pribadi', 'Tambahkan barang atau persiapan sendiri', 'Tambah', 'Hapus', 'Item ini sudah ada.', 'Maksimal 100 item pribadi.', 'Disimpan hanya pada perangkat dan browser ini.']}[language];
   const [error, setError] = useState(false);
+  const total = data.phaseChecklist.length + personal.length;
+  const finished = new Set(done).size + personal.filter(item => item.done).length;
+  function savePersonal(next) {setPersonal(next); setError(!saveValue('sm-personal-checklist', JSON.stringify(next)));}
+  function add(event) {
+    event.preventDefault(); const trimmed = text.trim(); if (!trimmed) return;
+    if (personal.some(item => item.text.toLocaleLowerCase() === trimmed.toLocaleLowerCase()) || data.phaseChecklist.some(item => t(item).toLocaleLowerCase() === trimmed.toLocaleLowerCase())) {setMessage(labels[4]); return;}
+    if (personal.length >= 100) {setMessage(labels[5]); return;}
+    savePersonal([...personal, {id: crypto.randomUUID(), text: trimmed, done: false}]); setText(''); setMessage('');
+  }
   function toggle(index) {
     const next = done.includes(index) ? done.filter(i => i !== index) : [...done, index];
     setDone(next); setError(!saveValue('sm-phase-checks', JSON.stringify(next)));
   }
   return <><Banner title="Checklist Persediaan" subtitle="Tandakan persediaan yang sudah selesai. Disimpan pada peranti ini."/>
-    <div className="phase-progress" id="phase-progress"><strong>{done.length} / {data.phaseChecklist.length} {t('selesai')}</strong><div className="progress-line"><span style={{width: done.length / data.phaseChecklist.length * 100 + '%'}}/></div></div>
+    <div className="phase-progress" id="phase-progress"><strong>{finished} / {total} {t('selesai')}</strong><div className="progress-line"><span style={{width: finished / total * 100 + '%'}}/></div></div>
     <div className="phase-checks">{data.phaseChecklist.map((item, index) => <label key={index}><input type="checkbox" data-phase-check={index} checked={done.includes(index)} onChange={() => toggle(index)}/><span>{t(item)}</span></label>)}</div>
+    <section className="sm-personal-checklist"><h2>{labels[0]}</h2><p className="muted">{labels[6]}</p><form onSubmit={add}><label htmlFor="personal-item">{labels[1]}</label><div className="sm-personal-add"><input id="personal-item" className="search" value={text} maxLength={120} required onChange={event => {setText(event.target.value); setMessage('');}}/><button className="primary" disabled={!text.trim() || personal.length >= 100}>{labels[2]}</button></div></form>{message && <p role="status">{message}</p>}<ul>{personal.map(item => <li key={item.id}><label><input type="checkbox" checked={item.done} onChange={() => savePersonal(personal.map(value => value.id === item.id ? {...value, done: !value.done} : value))}/><span>{item.text}</span></label><button type="button" aria-label={labels[3] + ': ' + item.text} onClick={() => savePersonal(personal.filter(value => value.id !== item.id))}>{labels[3]}</button></li>)}</ul></section>
     {error && <p role="status">{t('Ruang simpanan peranti tidak mencukupi.')}</p>}
     <div className="notice sm-checklist-guide-note">{t('Senarai ini panduan umum. Keperluan dokumen dan perjalanan perlu disahkan dengan pihak berkaitan.')}</div>
   </>;
