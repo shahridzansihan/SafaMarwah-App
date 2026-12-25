@@ -3,6 +3,7 @@ import {createRoot} from 'react-dom/client';
 import App from './App';
 import './styles/app.css';
 import './styles/react.css';
+import './styles/buttons.css';
 
 class ErrorBoundary extends Component {
   state = {failed: false};
