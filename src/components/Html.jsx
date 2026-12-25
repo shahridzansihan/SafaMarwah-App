@@ -24,6 +24,20 @@ export default function Html({html}) {
         if (attributes[name] && !/^(https?:|mailto:|tel:|#|\.?\.?\/|[^:/]+$)/i.test(attributes[name].trim())) delete attributes[name];
       }
       const props = attributesToProps(attributes);
+      // React style objects do not support !important in a value. Preserve the
+      // original presentation's explicit priorities using the DOM style API.
+      const priorityStyles = Object.entries(props.style || {}).filter(([, value]) => typeof value === 'string' && /!important\s*$/i.test(value));
+      if (priorityStyles.length) {
+        props.style = {...props.style};
+        for (const [name] of priorityStyles) delete props.style[name];
+        props.ref = element => {
+          if (!element) return;
+          for (const [name, value] of priorityStyles) {
+            const property = name.startsWith('--') ? name : name.replace(/[A-Z]/g, letter => '-' + letter.toLowerCase());
+            element.style.setProperty(property, value.replace(/!important\s*$/i, '').trim(), 'important');
+          }
+        };
+      }
       if (props.target === '_blank') props.rel = 'noopener noreferrer';
       for (const name of ['aria-label', 'title', 'placeholder']) if (props[name]) props[name] = app.t(props[name]);
       const action = original.onclick?.replace(/;return false$/, '').trim();

@@ -2,6 +2,7 @@
 .sm-react-search-results{max-height:40vh;overflow-y:auto;margin-top:16px;display:grid;gap:8px}
 .sm-react-search-results button{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;border:1px solid #dce5dd;border-radius:12px;background:#fffdf7;color:#075443;padding:12px 14px;font:inherit}
 #sm-articles-content{background:transparent;border:0;box-shadow:none;border-radius:0;padding:0;margin:0;width:100%;min-width:0}
+html body #main #sm-articles-home{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0 13px!important;margin:24px 0!important;box-sizing:border-box!important;width:100%!important}
 .top.home-top:has(#display-settings:not([hidden])){z-index:200!important;pointer-events:auto!important}
 .top.home-top #display-settings:not([hidden]){pointer-events:auto!important}
 html.sm-native-android{background:#002b23}
