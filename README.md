@@ -50,3 +50,9 @@ Guide, prayer, reference and search code loads when opened. The homepage does no
 The offline panel confirms readiness through the service worker only after every required file is present and the worker matches the current build identity. Missing or outdated storage is labelled accurately; Save offline guides can repair an incomplete cache while connected. Native offline snapshots show that guides are bundled. New articles, map links, article translations and current prayer times still require internet.
 
 Search groups results into guides, prayers, FAQ, references and articles, with per-category counts and filters. It indexes content once per language/feed update, matches multiple words regardless of order, normalizes Arabic vocalization and Latin accents, and opens the selected prayer or FAQ directly. Existing religious content remains unchanged.
+
+## Personal reading and preparation
+
+Arabic prayer text has an independent 80–200% size control on the prayer and step pages, with reset and saved preference (`sm-arabic-font`). General text size remains separate. The guide overview offers Resume last reading after a valid step is opened (`sm-last-guide-step`); this records reading only, not religious completion.
+
+The checklist preserves the ten original items and their `sm-phase-checks` state. Users can add, check and delete up to 100 personal items of 120 characters each (`sm-personal-checklist`); progress includes both lists. User text renders as plain text. These preferences and items belong to the current device/browser storage, are available offline, and do not sync between devices. Storage failures are shown rather than claiming a successful save.
