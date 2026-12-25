@@ -1,7 +1,8 @@
 import React from 'react';
 import {useState} from 'react';
 import {useApp} from '../lib/context';
-import {getGuides, getSteps, getDuas} from '../lib/i18n';
+import {getGuides, getSteps} from '../lib/guides';
+import {getDuas} from '../lib/prayers';
 import Html from '../components/Html';
 import {DuaCard} from './Prayers';
 
