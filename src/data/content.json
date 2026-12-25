@@ -1,0 +1,1282 @@
+{
+  "steps": [
+    [
+      "Persediaan Ihram",
+      "Mandi, pakaian ihram, miqat dan niat"
+    ],
+    [
+      "Talbiah dan Perjalanan",
+      "Talbiah dan perjalanan menuju Makkah"
+    ],
+    [
+      "Masjidil Haram",
+      "Masuk masjid dan melihat Kaabah"
+    ],
+    [
+      "Tawaf Tujuh Pusingan",
+      "Panduan tawaf dan zikir pilihan"
+    ],
+    [
+      "Selepas Tawaf",
+      "Solat sunat tawaf dan Zamzam"
+    ],
+    [
+      "Menuju Safa",
+      "Persediaan memulakan sa’ie"
+    ],
+    [
+      "Sa’ie Tujuh Perjalanan",
+      "Safa ke Marwah sehingga perjalanan ketujuh"
+    ],
+    [
+      "Tahallul",
+      "Bercukur atau bergunting dan selesai Umrah"
+    ]
+  ],
+  "duas": [
+    {
+      "title": "Doa Kebaikan Dunia dan Akhirat",
+      "group": "Al-Quran",
+      "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+      "rumi": "Rabbana atina fid-dunya hasanah, wa fil-akhirati hasanah, wa qina ‘adhaban-nar.",
+      "ms": "Wahai Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan peliharalah kami daripada azab neraka.",
+      "src": "Surah al-Baqarah 2:201"
+    },
+    {
+      "title": "Doa Memohon Keampunan",
+      "group": "Al-Quran",
+      "ar": "رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
+      "rumi": "Rabbana zalamna anfusana wa il-lam taghfir lana wa tarhamna lanakunanna minal-khasirin.",
+      "ms": "Wahai Tuhan kami, kami telah menzalimi diri sendiri. Jika Engkau tidak mengampuni dan merahmati kami, nescaya kami termasuk orang yang rugi.",
+      "src": "Surah al-A‘raf 7:23"
+    },
+    {
+      "title": "Doa Tambahkan Ilmu",
+      "group": "Al-Quran",
+      "ar": "رَبِّ زِدْنِي عِلْمًا",
+      "rumi": "Rabbi zidni ‘ilma.",
+      "ms": "Wahai Tuhanku, tambahkanlah ilmuku.",
+      "src": "Surah Taha 20:114"
+    },
+    {
+      "title": "Doa Memohon Rahmat",
+      "group": "Al-Quran",
+      "ar": "رَبِّ اغْفِرْ وَارْحَمْ وَأَنْتَ خَيْرُ الرَّاحِمِينَ",
+      "rumi": "Rabbighfir warham wa anta khayrur-rahimin.",
+      "ms": "Wahai Tuhanku, ampunilah dan rahmatilah; Engkaulah sebaik-baik yang mengasihani.",
+      "src": "Surah al-Mu’minun 23:118"
+    },
+    {
+      "title": "Doa Untuk Keluarga",
+      "group": "Al-Quran",
+      "ar": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+      "rumi": "Rabbana hab lana min azwajina wa dhurriyyatina qurrata a‘yunin waj‘alna lil-muttaqina imama.",
+      "ms": "Wahai Tuhan kami, kurniakanlah kepada kami pasangan dan keturunan sebagai penyejuk mata, dan jadikanlah kami teladan bagi orang bertakwa.",
+      "src": "Surah al-Furqan 25:74"
+    },
+    {
+      "title": "Doa Nabi Yunus",
+      "group": "Al-Quran",
+      "ar": "لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+      "rumi": "La ilaha illa anta subhanaka inni kuntu minaz-zalimin.",
+      "ms": "Tiada Tuhan selain Engkau. Maha Suci Engkau. Sesungguhnya aku termasuk orang yang zalim.",
+      "src": "Surah al-Anbiya’ 21:87"
+    },
+    {
+      "title": "Takbir di Hajar Aswad",
+      "group": "Zikir Sunnah",
+      "ar": "اللَّهُ أَكْبَرُ",
+      "rumi": "Allahu akbar.",
+      "ms": "Allah Maha Besar.",
+      "src": "Sahih al-Bukhari 1613 (takbir ketika mengisyaratkan Hajar Aswad)"
+    },
+    {
+      "title": "Talbiah",
+      "group": "Zikir Sunnah",
+      "ar": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ",
+      "rumi": "Labbaikal-lahumma labbaik, labbaika la sharika laka labbaik, innal-hamda wan-ni‘mata laka wal-mulk, la sharika lak.",
+      "ms": "Aku menyahut seruan-Mu ya Allah. Tiada sekutu bagi-Mu. Sesungguhnya segala pujian, nikmat dan kerajaan adalah milik-Mu.",
+      "src": "Sahih al-Bukhari 1549; Sahih Muslim 1184 (talbiah)"
+    },
+    {
+      "title": "Doa Untuk Ibu Bapa",
+      "group": "Al-Quran",
+      "ar": "رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
+      "rumi": "Rabbighfir li wa liwalidayya wa lil-mu’minina yawma yaqumul-hisab.",
+      "ms": "Wahai Tuhanku, ampunilah aku, kedua ibu bapaku dan orang beriman pada hari perhitungan.",
+      "src": "Surah Ibrahim 14:41"
+    },
+    {
+      "title": "Doa Masuk Masjid",
+      "group": "Zikir Sunnah",
+      "ar": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+      "rumi": "Allahumma-ftah li abwaba rahmatik.",
+      "ms": "Ya Allah, bukakanlah bagiku pintu-pintu rahmat-Mu.",
+      "src": "Sahih Muslim 713"
+    },
+    {
+      "title": "Zikir di Safa dan Marwah",
+      "group": "Zikir Sunnah",
+      "ar": "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "rumi": "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa huwa ‘ala kulli shay’in qadir.",
+      "ms": "Tiada Tuhan selain Allah Yang Esa, tiada sekutu bagi-Nya. Milik-Nya kerajaan dan segala pujian; Dia Maha Berkuasa atas segala sesuatu.",
+      "src": "Sahih Muslim 1218 (sebahagian zikir di Safa dan Marwah)"
+    }
+  ],
+  "content": [
+    [
+      "Persediaan Ihram",
+      "Rukun Umrah bermula dengan niat ihram untuk Umrah. Bersihkan diri dan mandi sunat jika mampu. Lelaki memakai dua helai kain ihram yang sesuai; wanita memakai pakaian menutup aurat menurut syarak. Niat dalam hati ketika berada di miqat atau sebelum melepasi sempadannya. Tidak disyaratkan lafaz niat tertentu.",
+      "Wajib Umrah termasuk berniat di miqat dan menjaga larangan ihram. Selepas berniat, elakkan antara lain memakai wangi-wangian, memotong kuku atau rambut, hubungan suami isteri dan larangan lain yang berkenaan. Larangan pakaian berjahit yang membentuk anggota khusus untuk lelaki; wanita tidak memakai niqab atau sarung tangan ketika ihram. Dapatkan nasihat mutawif bagi kes khusus."
+    ],
+    [
+      "Talbiah dan Perjalanan",
+      "Perbanyakkan talbiah selepas niat ihram sepanjang perjalanan ke Makkah, dan hentikan apabila mula melakukan tawaf Umrah. Pelihara adab, aurat dan larangan ihram.",
+      "Talbiah ialah zikir sunat, bukan pengganti niat ihram. Rujuk bacaan lengkap dalam Koleksi Doa."
+    ],
+    [
+      "Masjidil Haram",
+      "Masuk masjid dengan kaki kanan jika mampu. Antara doa masuk masjid yang diajarkan ialah: Allahumma-ftah li abwaba rahmatik (Ya Allah, bukakanlah bagiku pintu-pintu rahmat-Mu). Berjalan dengan tenang dan elakkan mengganggu jemaah lain.",
+      "Tiada doa tertentu yang diwajibkan ketika pertama kali melihat Kaabah. Berdoalah dengan doa yang baik; utamakan keselamatan dan arahan pengurusan masjid."
+    ],
+    [
+      "Tawaf Tujuh Pusingan",
+      "Tawaf Umrah ialah rukun. Pastikan suci daripada hadas dan najis serta menutup aurat mengikut panduan mazhab Syafi‘i yang lazim diamalkan di Malaysia. Bermula sejajar Hajar Aswad, dengan Kaabah sentiasa di sebelah kiri; lengkapkan tujuh pusingan mengelilingi Kaabah dari luar Hijr Ismail. Jika tidak dapat mendekati Hajar Aswad, isyaratkan dan bertakbir tanpa berebut atau menyakiti orang lain.",
+      "Jangan melintas melalui Hijr Ismail kerana ia sebahagian daripada Kaabah. Antara Rukun Yamani dan Hajar Aswad boleh membaca doa Rabbana atina. Tiada doa khusus wajib bagi setiap pusingan. Jika wuduk batal, bilangan pusingan diragui atau berlaku haid, dapatkan panduan mutawif sebelum meneruskan."
+    ],
+    [
+      "Selepas Tawaf",
+      "Setelah selesai tujuh pusingan tawaf, sunat menunaikan solat dua rakaat di tempat yang tidak menghalang pergerakan jemaah. Jika mudah, lakukan di belakang Maqam Ibrahim tanpa mendesak orang lain. Minum air Zamzam dan berdoa.",
+      "Solat sunat tawaf dan minum Zamzam bukan rukun Umrah. Jangan menangguhkan perjalanan ibadah semata-mata untuk solat di kawasan yang sesak."
+    ],
+    [
+      "Menuju Safa",
+      "Pergi ke Safa untuk memulakan sa‘ie, yang merupakan rukun Umrah. Ayat al-Baqarah 2:158 menyebut Safa dan Marwah sebagai syiar Allah. Dalam hadis Jabir (Sahih Muslim 1218), Nabi SAW memulakan sa‘ie dari Safa dan berzikir serta berdoa di atasnya.",
+      "Boleh membaca 'Inna as-Safa wal-Marwata min sha‘a'irillah' ketika menghampiri Safa. Zikir yang diriwayatkan termasuk 'Allahu akbar' dan 'La ilaha illallah wahdahu la sharika lah...' (lihat Koleksi Doa)."
+    ],
+    [
+      "Sa‘ie Tujuh Perjalanan",
+      "Mulakan dari Safa menuju Marwah: itu perjalanan pertama. Marwah ke Safa ialah perjalanan kedua. Ulang hingga tujuh perjalanan, dan perjalanan ketujuh berakhir di Marwah. Sa‘ie dilakukan selepas tawaf yang sah, mengikut laluan yang ditetapkan antara Safa dan Marwah.",
+      "Lelaki disunatkan berlari anak di kawasan bertanda hijau jika mampu dan tidak memudaratkan orang lain; wanita berjalan seperti biasa. Tiada doa khusus wajib bagi setiap perjalanan. Jika timbul keraguan kiraan atau isu keuzuran, rujuk pembimbing."
+    ],
+    [
+      "Tahallul",
+      "Selepas melengkapkan sa‘ie, lakukan tahallul dengan bercukur atau bergunting rambut. Lelaki digalakkan bercukur, atau memendekkan rambut mengikut ketetapan fiqh; wanita memotong sedikit rambut, bukan mencukur kepala. Dalam panduan mazhab Syafi‘i, sekurang-kurangnya tiga helai rambut dipotong atau dicukur.",
+      "Tahallul ialah rukun Umrah. Aplikasi ini tidak boleh mengesahkan kesahan ibadah secara automatik. Jika ada rukun atau wajib yang tertinggal, jangan anggap Umrah selesai tanpa merujuk mutawif atau pihak berautoriti."
+    ]
+  ],
+  "smContentEn": [
+    [
+      "Preparing for Ihram",
+      "Umrah begins with the intention to enter ihram. Clean yourself and perform the recommended bath if possible. Men wear two appropriate ihram cloths; women wear clothing that covers the awrah according to Islamic requirements. Make the intention in your heart at the miqat or before crossing its boundary. No particular spoken formula is required.",
+      "Obligations include entering ihram at the miqat and observing its restrictions. After intending ihram, avoid perfume, cutting nails or hair, marital relations and other applicable prohibitions. Restrictions on fitted sewn garments apply specifically to men; women should not wear a face veil or gloves during ihram. Ask a qualified guide about exceptional circumstances."
+    ],
+    [
+      "Talbiyah and Journey",
+      "Recite the talbiyah frequently after entering ihram on the journey to Makkah, stopping when you begin the Umrah tawaf. Maintain good manners, modesty and the restrictions of ihram.",
+      "Talbiyah is recommended remembrance, not a substitute for the intention to enter ihram. See the full recitation in the prayer collection."
+    ],
+    [
+      "Al-Masjid al-Haram",
+      "Enter the mosque with your right foot if possible. A taught supplication is Allahumma-ftah li abwaba rahmatik (O Allah, open for me the doors of Your mercy). Walk calmly and avoid disturbing others.",
+      "No specific supplication is obligatory upon first seeing the Kaaba. Make beneficial supplications, prioritize safety and follow mosque staff instructions."
+    ],
+    [
+      "Seven Circuits of Tawaf",
+      "Tawaf is a pillar of Umrah. Be free from ritual impurity and physical impurities and cover the awrah according to the Shafi'i guidance commonly followed in Malaysia. Begin aligned with the Black Stone, keeping the Kaaba to your left. Complete seven circuits outside Hijr Ismail. If you cannot approach the Black Stone, gesture and say the takbir without pushing or hurting anyone.",
+      "Do not cut through Hijr Ismail because it is part of the Kaaba. You may recite Rabbana atina between the Yemeni Corner and the Black Stone. No particular prayer is compulsory for each circuit. If ablution is invalidated, the circuit count is uncertain or menstruation begins, consult your guide before continuing."
+    ],
+    [
+      "After Tawaf",
+      "After seven circuits, it is recommended to pray two rak'ahs in a place that does not obstruct others. If convenient, pray behind Maqam Ibrahim without crowding. Drink Zamzam water and supplicate.",
+      "The recommended tawaf prayer and drinking Zamzam are not pillars of Umrah. Do not delay worship merely to pray in a crowded spot."
+    ],
+    [
+      "Proceeding to Safa",
+      "Proceed to Safa to begin sa'i, a pillar of Umrah. Quran 2:158 describes Safa and Marwah as symbols of Allah. In the narration of Jabir (Sahih Muslim 1218), the Prophet began sa'i at Safa, remembering Allah and supplicating there.",
+      "You may recite Inna as-Safa wal-Marwata min sha'a'irillah when approaching Safa. Narrated remembrances include Allahu akbar and La ilaha illallah wahdahu la sharika lah (see the prayer collection)."
+    ],
+    [
+      "Seven Walks of Sa'i",
+      "Start from Safa toward Marwah: this is the first walk. Marwah to Safa is the second. Continue for seven walks, finishing at Marwah. Sa'i follows a valid tawaf and uses the designated route between Safa and Marwah.",
+      "Men are encouraged to jog between the green markers when able and without harming others; women walk normally. No specific prayer is obligatory for each walk. Consult your guide if uncertain about the count or special circumstances."
+    ],
+    [
+      "Tahallul",
+      "After completing sa'i, exit ihram by shaving or trimming the hair. Men are encouraged to shave or trim according to Islamic legal guidance; women trim a small amount rather than shaving their heads. Under Shafi'i guidance, at least three hairs must be cut or shaved.",
+      "Tahallul is a pillar of Umrah. This application cannot automatically certify the validity of worship. If a pillar or obligation was missed, do not assume Umrah is complete without consulting a qualified guide or religious authority."
+    ]
+  ],
+  "smContentId": [
+    [
+      "Persiapan Ihram",
+      "Rukun Umrah dimulai dengan niat ihram untuk Umrah. Bersihkan diri dan mandi sunah jika mampu. Pria mengenakan dua helai kain ihram yang sesuai; wanita mengenakan pakaian yang menutup aurat sesuai syariat. Niat dilakukan dalam hati ketika berada di miqat atau sebelum melewati batasnya. Tidak disyaratkan lafal niat tertentu.",
+      "Kewajiban Umrah mencakup berniat di miqat dan menjaga larangan ihram. Setelah berniat, hindari antara lain penggunaan wewangian, memotong kuku atau rambut, hubungan suami istri, serta larangan lain yang berlaku. Larangan pakaian yang dijahit mengikuti bentuk anggota tubuh berlaku khusus bagi pria; wanita tidak mengenakan niqab atau sarung tangan saat ihram. Mintalah nasihat pembimbing untuk keadaan khusus."
+    ],
+    [
+      "Talbiyah dan Perjalanan",
+      "Perbanyak talbiyah setelah berniat ihram selama perjalanan ke Makkah, dan hentikan ketika mulai melaksanakan tawaf Umrah. Jagalah adab, aurat, dan larangan ihram.",
+      "Talbiyah adalah zikir sunah, bukan pengganti niat ihram. Lihat bacaan lengkap dalam Kumpulan Doa."
+    ],
+    [
+      "Masjidil Haram",
+      "Masuklah ke masjid dengan kaki kanan jika mampu. Di antara doa masuk masjid yang diajarkan adalah: Allahumma-ftah li abwaba rahmatik (Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu). Berjalanlah dengan tenang dan jangan mengganggu jemaah lain.",
+      "Tidak ada doa tertentu yang diwajibkan ketika pertama kali melihat Ka'bah. Berdoalah dengan doa yang baik; utamakan keselamatan dan arahan pengelola masjid."
+    ],
+    [
+      "Tawaf Tujuh Putaran",
+      "Tawaf Umrah adalah rukun. Pastikan suci dari hadas dan najis serta menutup aurat sesuai panduan mazhab Syafi'i yang umum diamalkan di Malaysia. Mulailah sejajar Hajar Aswad, dengan Ka'bah selalu di sebelah kiri; selesaikan tujuh putaran mengelilingi Ka'bah dari luar Hijr Ismail. Jika tidak dapat mendekati Hajar Aswad, cukup memberi isyarat dan bertakbir tanpa berebut atau menyakiti orang lain.",
+      "Jangan melintas melalui Hijr Ismail karena merupakan bagian dari Ka'bah. Di antara Rukun Yamani dan Hajar Aswad dapat membaca doa Rabbana atina. Tidak ada doa khusus yang wajib untuk setiap putaran. Jika wudu batal, jumlah putaran diragukan, atau terjadi haid, mintalah panduan pembimbing sebelum melanjutkan."
+    ],
+    [
+      "Setelah Tawaf",
+      "Setelah menyelesaikan tujuh putaran tawaf, disunahkan salat dua rakaat di tempat yang tidak menghalangi pergerakan jemaah. Jika memungkinkan, lakukan di belakang Maqam Ibrahim tanpa mendesak orang lain. Minumlah air Zamzam dan berdoalah.",
+      "Salat sunah tawaf dan minum Zamzam bukan rukun Umrah. Jangan menunda perjalanan ibadah hanya untuk salat di tempat yang padat."
+    ],
+    [
+      "Menuju Safa",
+      "Pergilah ke Safa untuk memulai sa'i, yang merupakan rukun Umrah. Surah al-Baqarah 2:158 menyebut Safa dan Marwah sebagai syiar Allah. Dalam hadis Jabir (Sahih Muslim 1218), Nabi SAW memulai sa'i dari Safa, lalu berzikir dan berdoa di atasnya.",
+      "Boleh membaca 'Inna as-Safa wal-Marwata min sha'a'irillah' ketika mendekati Safa. Zikir yang diriwayatkan termasuk 'Allahu akbar' dan 'La ilaha illallah wahdahu la sharika lah...' (lihat Kumpulan Doa)."
+    ],
+    [
+      "Sa'i Tujuh Perjalanan",
+      "Mulailah dari Safa menuju Marwah: itulah perjalanan pertama. Marwah ke Safa adalah perjalanan kedua. Ulangi hingga tujuh perjalanan, dan perjalanan ketujuh berakhir di Marwah. Sa'i dilakukan setelah tawaf yang sah, melalui jalur yang ditentukan antara Safa dan Marwah.",
+      "Pria disunahkan berlari kecil di area bertanda hijau jika mampu dan tidak membahayakan orang lain; wanita berjalan seperti biasa. Tidak ada doa khusus yang wajib untuk setiap perjalanan. Jika ragu mengenai hitungan atau ada kondisi khusus, konsultasikan kepada pembimbing."
+    ],
+    [
+      "Tahallul",
+      "Setelah menyelesaikan sa'i, lakukan tahallul dengan mencukur atau memotong rambut. Pria dianjurkan mencukur habis atau memendekkan rambut sesuai ketentuan fikih; wanita memotong sedikit rambut, bukan mencukur kepala. Dalam panduan mazhab Syafi'i, sekurang-kurangnya tiga helai rambut dipotong atau dicukur.",
+      "Tahallul adalah rukun Umrah. Aplikasi ini tidak dapat memastikan keabsahan ibadah secara otomatis. Jika ada rukun atau kewajiban yang terlewat, jangan menganggap Umrah selesai tanpa berkonsultasi dengan pembimbing atau pihak berwenang."
+    ]
+  ],
+  "phaseChecklist": [
+    "Pasport dan dokumen perjalanan",
+    "Visa atau kelulusan perjalanan yang diperlukan",
+    "Tiket penerbangan dan butiran hotel",
+    "Maklumat mutawif dan nombor waris",
+    "Pakaian ihram dan pakaian sesuai",
+    "Ubat-ubatan peribadi dan preskripsi",
+    "Kelengkapan kebersihan dan beg kecil",
+    "Semak panduan rukun dan wajib Umrah",
+    "Semak maklumat miqat perjalanan",
+    "Simpan salinan dokumen secara selamat"
+  ],
+  "smFaqTranslations": {
+    "en": [
+      [
+        "What are the pillars of Umrah?",
+        "According to Shafi'i guidance commonly followed in Malaysia: entering ihram with intention, tawaf, sa'i, cutting or shaving the hair, and performing these in order. Consult your guide for details."
+      ],
+      [
+        "What are the obligations of Umrah?",
+        "These include entering ihram at the miqat and observing ihram restrictions. Missing an obligation may require compensation (dam); seek guidance for individual circumstances."
+      ],
+      [
+        "Is a specific prayer required for every Tawaf circuit?",
+        "No specific prayer is obligatory for each circuit. Pilgrims may remember Allah and make appropriate supplications."
+      ],
+      [
+        "What if I forget my Tawaf or Sa'i count?",
+        "Do not rely solely on a digital counter. If unsure about the count or validity of worship, consult a qualified guide."
+      ],
+      [
+        "Is ablution required for Tawaf?",
+        "In Shafi'i practice, freedom from ritual impurity is a condition for valid tawaf. Consult your guide if you encounter ablution difficulties, as legal details vary."
+      ],
+      [
+        "Can Sa'i be performed before Tawaf?",
+        "Sa'i for Umrah is performed after a valid tawaf. Consult your guide if the sequence was interrupted."
+      ],
+      [
+        "When is Tahallul performed?",
+        "Tahallul by trimming or shaving the hair is performed after sa'i in the Umrah sequence."
+      ],
+      [
+        "What does Miqat mean?",
+        "Miqat makani is the designated boundary for entering ihram. Pilgrims should identify the relevant miqat for their travel route."
+      ]
+    ],
+    "id": [
+      [
+        "Apa saja rukun Umrah?",
+        "Menurut panduan mazhab Syafi'i yang lazim digunakan di Malaysia: niat ihram, tawaf, sa'i, memotong atau mencukur rambut, dan tertib. Konsultasikan rinciannya kepada pembimbing."
+      ],
+      [
+        "Apa saja kewajiban Umrah?",
+        "Di antaranya berniat ihram di miqat dan menjaga larangan ihram. Meninggalkan kewajiban dapat berimplikasi dam; mintalah panduan untuk kondisi khusus."
+      ],
+      [
+        "Apakah doa tertentu wajib pada setiap putaran Tawaf?",
+        "Tidak ada doa khusus yang diwajibkan untuk setiap putaran. Jemaah boleh berzikir dan berdoa dengan bacaan yang baik."
+      ],
+      [
+        "Bagaimana jika lupa jumlah Tawaf atau Sa'i?",
+        "Jangan hanya mengandalkan penghitung digital. Jika ragu mengenai jumlah atau keabsahan ibadah, mintalah panduan pembimbing yang kompeten."
+      ],
+      [
+        "Apakah wudu diperlukan untuk Tawaf?",
+        "Dalam praktik mazhab Syafi'i, suci dari hadas merupakan syarat sah tawaf. Jika ada masalah wudu, konsultasikan kepada pembimbing karena terdapat rincian hukum."
+      ],
+      [
+        "Bolehkah Sa'i dilakukan sebelum Tawaf?",
+        "Sa'i Umrah dilakukan setelah tawaf yang sah. Mintalah panduan jika urutan ibadah terganggu."
+      ],
+      [
+        "Kapan tahallul dilakukan?",
+        "Tahallul dengan memotong atau mencukur rambut dilakukan setelah sa'i dalam urutan Umrah."
+      ],
+      [
+        "Apa arti miqat?",
+        "Miqat makani adalah batas tempat untuk memulai ihram. Jemaah perlu mengetahui miqat sesuai rute perjalanan masing-masing."
+      ]
+    ]
+  },
+  "phase2Faq": [
+    [
+      "Apakah rukun Umrah?",
+      "Menurut panduan mazhab Syafi‘i yang lazim digunakan di Malaysia: niat ihram, tawaf, sa‘ie, bergunting atau bercukur, dan tertib. Rujuk mutawif bagi perincian."
+    ],
+    [
+      "Apakah wajib Umrah?",
+      "Antara wajib Umrah ialah berniat ihram di miqat dan menjaga larangan ihram. Meninggalkan wajib boleh membawa implikasi dam; rujuk pembimbing untuk keadaan khusus."
+    ],
+    [
+      "Adakah doa tertentu wajib bagi setiap pusingan Tawaf?",
+      "Tidak ada doa khusus yang diwajibkan untuk setiap pusingan. Jemaah boleh berzikir dan berdoa dengan bacaan yang baik."
+    ],
+    [
+      "Bagaimana jika terlupa bilangan Tawaf atau Sa‘ie?",
+      "Jangan bergantung sepenuhnya pada kaunter digital. Jika ragu tentang bilangan atau kesahan ibadah, dapatkan panduan mutawif atau pembimbing yang berkelayakan."
+    ],
+    [
+      "Adakah wuduk diperlukan untuk Tawaf?",
+      "Dalam amalan mazhab Syafi‘i, suci daripada hadas merupakan syarat sah tawaf. Jika berlaku masalah wuduk, rujuk mutawif kerana terdapat perincian hukum."
+    ],
+    [
+      "Bolehkah Sa‘ie dibuat sebelum Tawaf?",
+      "Sa‘ie Umrah dilakukan selepas Tawaf yang sah. Rujuk pembimbing jika turutan ibadah terganggu."
+    ],
+    [
+      "Bilakah tahallul dilakukan?",
+      "Tahallul melalui bergunting atau bercukur dilakukan selepas Sa‘ie dalam turutan Umrah."
+    ],
+    [
+      "Apakah maksud miqat?",
+      "Miqat makani ialah sempadan tempat untuk memulakan ihram. Jemaah perlu mengenal pasti miqat berdasarkan laluan perjalanan masing-masing."
+    ]
+  ],
+  "phase2Miqat": [
+    [
+      "Dzul Hulaifah (Bir Ali)",
+      "Laluan dari Madinah",
+      "Dhul Hulaifah Miqat Mosque Medina",
+      "Terletak berhampiran Madinah dan dikenali sebagai Abyar Ali. Miqat ini digunakan oleh jemaah yang menuju ke Makkah melalui laluan Madinah, termasuk mereka yang menziarahi Masjid Nabawi terlebih dahulu."
+    ],
+    [
+      "Al-Juhfah / Rabigh",
+      "Laluan dari arah Syam",
+      "Rabigh Miqat",
+      "Al-Juhfah ialah miqat bagi jemaah yang datang dari arah Syam, Mesir dan kawasan sekitarnya. Rabigh lazim dijadikan tempat berihram kerana kedudukannya berhampiran laluan ke miqat asal Al-Juhfah."
+    ],
+    [
+      "Qarn al-Manazil",
+      "Laluan dari arah Najd",
+      "Qarn al Manazil Miqat",
+      "Dikenali juga sebagai As-Sail al-Kabir, miqat ini digunakan oleh jemaah dari arah Najd dan laluan tertentu dari Taif. Jemaah perlu berniat ihram sebelum melepasi sempadan miqat yang berkaitan."
+    ],
+    [
+      "Yalamlam",
+      "Laluan dari arah Yaman",
+      "Yalamlam Miqat",
+      "Yalamlam ialah miqat bagi jemaah yang datang dari arah Yaman. Bagi perjalanan udara yang melalui garis miqat ini, persediaan ihram dan niat perlu dibuat sebelum pesawat melintasinya."
+    ],
+    [
+      "Dzat Irq",
+      "Laluan dari arah Iraq",
+      "Dhat Irq Miqat",
+      "Dzat Irq ditetapkan sebagai miqat bagi jemaah yang datang dari arah Iraq dan kawasan timur laut Makkah. Lokasi ini menjadi sempadan memulakan ihram bagi laluan yang melaluinya."
+    ]
+  ],
+  "smIlmTopics": [
+    {
+      "title": "Syarat Wajib Umrah",
+      "subtitle": "Siapa yang diwajibkan menunaikan umrah",
+      "content": "<div class=\"phase2-panel sm-ilm-panel\"><h2>01 · Syarat Wajib Umrah</h2><p>Syarat wajib menentukan siapa yang dituntut menunaikan umrah. Ia berbeza daripada rukun yang menentukan kesahan pelaksanaan ibadah.</p><div class=\"sm-ilm-grid\">\n<div class=\"sm-ilm-item\"><b>Islam</b><span>Kewajipan ibadah umrah ditujukan kepada orang Islam.</span></div>\n<div class=\"sm-ilm-item\"><b>Baligh</b><span>Kanak-kanak boleh mengerjakan umrah, tetapi kewajipan selepas baligh mempunyai perincian tersendiri.</span></div>\n<div class=\"sm-ilm-item\"><b>Berakal</b><span>Keupayaan akal ialah syarat taklif.</span></div>\n<div class=\"sm-ilm-item\"><b>Merdeka</b><span>Syarat yang dibincangkan dalam kitab fiqh klasik dalam konteks sejarah perhambaan.</span></div>\n<div class=\"sm-ilm-item\"><b>Berkuasa (istita‘ah)</b><span>Mampu dari segi perbelanjaan, nafkah tanggungan, kesihatan, keselamatan dan keperluan perjalanan.</span></div>\n</div><p><b>Kemampuan:</b> Termasuk bekalan dan kos pergi balik, keperluan tanggungan, serta keselamatan perjalanan. Bagi yang uzur kekal atau meninggal dunia, persoalan badal umrah bergantung pada syarat dan keadaan; dapatkan penjelasan pihak berautoriti.</p><p><b>Jemaah wanita:</b> Persoalan mahram, teman perjalanan dan izin keluarga mempunyai perincian fiqh serta syarat perjalanan semasa. Jangan anggap semua keadaan tertakluk kepada satu ketetapan yang sama.</p></div>\n"
+    },
+    {
+      "title": "Lima Rukun Umrah",
+      "subtitle": "Rukun untuk menyempurnakan ibadah",
+      "content": "<div class=\"phase2-panel sm-ilm-panel\"><h2>02 · Lima Rukun Umrah</h2><ol><li><b>Niat ihram umrah</b> — berniat memasuki ibadah umrah.</li><li><b>Tawaf</b> — mengelilingi Kaabah tujuh pusingan dengan memenuhi syarat sah.</li><li><b>Sa‘ie</b> — tujuh perjalanan antara Safa dan Marwah mengikut tertibnya.</li><li><b>Bercukur atau bergunting</b> — tahallul dengan memenuhi ketentuan fiqh.</li><li><b>Tertib</b> — melaksanakan rukun mengikut susunan yang ditetapkan.</li></ol><p class=\"sm-ilm-callout\"><b>Jika rukun tertinggal:</b> umrah belum sempurna atau sah sehingga rukun yang berkenaan dipenuhi menurut hukumnya; dam sahaja tidak menggantikan rukun.</p></div>\n"
+    },
+    {
+      "title": "Dua Wajib Umrah",
+      "subtitle": "Miqat dan menjaga larangan ihram",
+      "content": "<div class=\"phase2-panel sm-ilm-panel\"><h2>03 · Dua Wajib Umrah</h2><ol><li><b>Berniat ihram di miqat</b> yang ditetapkan bagi laluan perjalanan.</li><li><b>Menjauhi larangan ihram</b> sepanjang tempoh berihram.</li></ol><p class=\"sm-ilm-callout\"><b>Jika wajib ditinggalkan:</b> umrah boleh kekal sah, namun dam mungkin diwajibkan mengikut jenis pelanggaran dan keadaannya. Rujuk mutawif atau pihak berautoriti.</p></div>\n"
+    },
+    {
+      "title": "Larangan Ketika Ihram",
+      "subtitle": "Perkara yang perlu dielakkan semasa ihram",
+      "content": "<div class=\"phase2-panel sm-ilm-panel\"><h2>04 · Larangan Ketika Ihram</h2><p>Berikut sepuluh perkara yang perlu diberi perhatian. Larangan khusus lelaki dan wanita dinyatakan; terdapat pengecualian, keadaan darurat dan perbezaan kesan hukum.</p><div class=\"sm-ilm-grid\">\n<div class=\"sm-ilm-item\"><b>01 · Memotong kuku</b><span>Dilarang memotong kuku dengan sengaja tanpa keuzuran yang dibenarkan.</span></div>\n<div class=\"sm-ilm-item\"><b>02 · Memakai wangi-wangian</b><span>Elakkan menggunakan minyak wangi pada badan atau pakaian selepas berniat ihram.</span></div>\n<div class=\"sm-ilm-item\"><b>03 · Menutup kepala (lelaki)</b><span>Lelaki dilarang menutup kepala dengan penutup yang melekap seperti topi; berteduh tidak semestinya dilarang.</span></div>\n<div class=\"sm-ilm-item\"><b>04 · Kasut yang menutup bahagian tertentu (lelaki)</b><span>Pemakaian kasut bagi lelaki mempunyai syarat tertentu; semak jenis alas kaki yang dibenarkan.</span></div>\n<div class=\"sm-ilm-item\"><b>05 · Pakaian berjahit mengikut bentuk badan (lelaki)</b><span>Larangan berkaitan pakaian yang dibentuk mengikut anggota, bukan semua kain yang mempunyai jahitan.</span></div>\n<div class=\"sm-ilm-item\"><b>06 · Akad nikah</b><span>Akad nikah ketika ihram dilarang; isu melamar dan kesahan akad mempunyai perincian hukum.</span></div>\n<div class=\"sm-ilm-item\"><b>07 · Sarung tangan dan penutup muka (wanita)</b><span>Wanita dilarang memakai niqab dan sarung tangan ketika ihram; cara menutup muka apabila perlu mempunyai perincian.</span></div>\n<div class=\"sm-ilm-item\"><b>08 · Mengambil atau merosakkan barang orang lain</b><span>Perbuatan mengambil hak orang lain tetap haram, sama ada dalam ihram atau tidak; ia bukan larangan ihram khusus yang lazim disenaraikan dalam fiqh.</span></div>\n<div class=\"sm-ilm-item\"><b>09 · Memburu haiwan darat tertentu</b><span>Dilarang memburu haiwan buruan darat semasa ihram, tertakluk pada perincian hukum.</span></div>\n<div class=\"sm-ilm-item\"><b>10 · Merosakkan tumbuhan kawasan haram</b><span>Larangan mencabut atau merosakkan tumbuhan tertentu di Tanah Haram berkaitan kehormatan kawasan haram, bukan semata-mata keadaan ihram.</span></div>\n</div><p><b>Larangan penting lain:</b> Mencabut rambut, hubungan kelamin dan perkara berkaitan syahwat juga mempunyai hukum khusus ketika ihram. Senarai ini ialah panduan pembelajaran, bukan senarai lengkap semua hukum.</p></div>\n"
+    }
+  ],
+  "smDuaTranslations": {
+    "en": [
+      [
+        "Prayer for Good in This World and the Hereafter",
+        "Our Lord, grant us good in this world and good in the Hereafter, and protect us from the punishment of the Fire."
+      ],
+      [
+        "Prayer for Forgiveness",
+        "Our Lord, we have wronged ourselves. If You do not forgive us and have mercy on us, we will surely be among the losers."
+      ],
+      [
+        "Prayer for Increased Knowledge",
+        "My Lord, increase me in knowledge."
+      ],
+      [
+        "Prayer for Mercy",
+        "My Lord, forgive and have mercy; You are the best of those who show mercy."
+      ],
+      [
+        "Prayer for Family",
+        "Our Lord, grant us spouses and offspring who bring comfort to our eyes, and make us examples for the righteous."
+      ],
+      [
+        "Prayer of Prophet Yunus",
+        "There is no god except You. Glory be to You. Indeed, I have been among the wrongdoers."
+      ],
+      [
+        "Takbir at the Black Stone",
+        "Allah is the Greatest."
+      ],
+      [
+        "Talbiyah",
+        "Here I am at Your service, O Allah, here I am. You have no partner. All praise, blessings and sovereignty belong to You. You have no partner."
+      ],
+      [
+        "Prayer for Parents",
+        "My Lord, forgive me, my parents and the believers on the Day the Reckoning takes place."
+      ],
+      [
+        "Prayer on Entering the Mosque",
+        "O Allah, open for me the doors of Your mercy."
+      ],
+      [
+        "Remembrance at Safa and Marwah",
+        "There is no god but Allah alone, without partner. To Him belong all sovereignty and praise, and He has power over all things."
+      ]
+    ],
+    "id": [
+      [
+        "Doa Kebaikan Dunia dan Akhirat",
+        "Ya Tuhan kami, berilah kami kebaikan di dunia dan di akhirat, serta lindungilah kami dari azab neraka."
+      ],
+      [
+        "Doa Memohon Ampunan",
+        "Ya Tuhan kami, kami telah menzalimi diri sendiri. Jika Engkau tidak mengampuni dan merahmati kami, tentulah kami termasuk orang yang rugi."
+      ],
+      [
+        "Doa Menambah Ilmu",
+        "Ya Tuhanku, tambahkanlah ilmuku."
+      ],
+      [
+        "Doa Memohon Rahmat",
+        "Ya Tuhanku, ampunilah dan rahmatilah; Engkaulah sebaik-baik pemberi rahmat."
+      ],
+      [
+        "Doa untuk Keluarga",
+        "Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan sebagai penyejuk mata, dan jadikanlah kami teladan bagi orang bertakwa."
+      ],
+      [
+        "Doa Nabi Yunus",
+        "Tiada Tuhan selain Engkau, Mahasuci Engkau. Sungguh, aku termasuk orang yang zalim."
+      ],
+      [
+        "Takbir di Hajar Aswad",
+        "Allah Mahabesar."
+      ],
+      [
+        "Talbiyah",
+        "Aku memenuhi panggilan-Mu, ya Allah. Tidak ada sekutu bagi-Mu. Segala pujian, nikmat, dan kerajaan adalah milik-Mu. Tidak ada sekutu bagi-Mu."
+      ],
+      [
+        "Doa untuk Orang Tua",
+        "Ya Tuhanku, ampunilah aku, kedua orang tuaku, dan orang-orang beriman pada hari perhitungan."
+      ],
+      [
+        "Doa Masuk Masjid",
+        "Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu."
+      ],
+      [
+        "Zikir di Safa dan Marwah",
+        "Tidak ada Tuhan selain Allah Yang Maha Esa, tanpa sekutu. Milik-Nya kerajaan dan segala pujian; Dia Mahakuasa atas segala sesuatu."
+      ]
+    ]
+  },
+  "smExtraLabels": {
+    "en": {
+      "Checklist Persediaan": "Preparation Checklist",
+      "Tandakan persediaan yang sudah selesai. Disimpan pada peranti ini.": "Tick the preparations you have completed. Saved on this device.",
+      "Pasport dan dokumen perjalanan": "Passport and travel documents",
+      "Visa atau kelulusan perjalanan yang diperlukan": "Required visa or travel authorization",
+      "Tiket penerbangan dan butiran hotel": "Flight tickets and hotel details",
+      "Maklumat mutawif dan nombor waris": "Guide and emergency contact details",
+      "Pakaian ihram dan pakaian sesuai": "Ihram clothing and suitable clothes",
+      "Ubat-ubatan peribadi dan preskripsi": "Personal medicines and prescriptions",
+      "Kelengkapan kebersihan dan beg kecil": "Toiletries and a small bag",
+      "Semak panduan rukun dan wajib Umrah": "Review the pillars and obligations of Umrah",
+      "Semak maklumat miqat perjalanan": "Check the miqat for your route",
+      "Simpan salinan dokumen secara selamat": "Store document copies securely",
+      "Kiraan disimpan secara automatik.": "Count saved automatically.",
+      "Kiraan tujuh dicapai. Sahkan sendiri ibadah anda.": "Seven counts reached. Verify your worship yourself.",
+      "Soalan Lazim Umrah": "Frequently Asked Questions",
+      "Jadual Perjalanan": "Travel Schedule",
+      "Peringatan Aktiviti": "Activity Reminders",
+      "Simpan penerbangan, hotel, ziarah dan aktiviti. Semua maklumat hanya pada peranti ini.": "Save flights, hotels, visits and activities. All information stays on this device.",
+      "Lapan peringkat, mengikut turutan ibadah.": "Eight stages in the order of worship.",
+      "Niat & Doa": "Intention & Prayers",
+      "Nota Penting": "Important Notes",
+      "Persediaan Ihram": "Preparing for Ihram",
+      "Talbiah dan Perjalanan": "Talbiyah and Journey",
+      "Tawaf Tujuh Pusingan": "Seven Circuits of Tawaf",
+      "Selepas Tawaf": "After Tawaf",
+      "Menuju Safa": "Proceeding to Safa",
+      "Sa’ie Tujuh Perjalanan": "Seven Walks of Sa'i",
+      "Rukun & Wajib Umrah": "Pillars & Obligations of Umrah",
+      "Panduan ringkas ini bukan pengganti kursus Umrah atau bimbingan mutawif. Rukun dan wajib Umrah perlu dipenuhi; rujuk pembimbing bagi kes khas.": "This brief guide does not replace an Umrah course or guidance from a qualified guide. Consult a guide for special circumstances."
+    },
+    "id": {
+      "Rukun & Wajib Umrah": "Rukun & Wajib Umrah",
+      "Panduan ringkas ini bukan pengganti kursus Umrah atau bimbingan mutawif. Rukun dan wajib Umrah perlu dipenuhi; rujuk pembimbing bagi kes khas.": "Panduan singkat ini bukan pengganti kursus Umrah atau bimbingan pembimbing. Rukun dan kewajiban Umrah harus dipenuhi; konsultasikan keadaan khusus kepada pembimbing."
+    }
+  },
+  "smI18n": {
+    "en": {
+      "Assalamualaikum ✦": "Assalamualaikum ✦",
+      "Teman ibadah anda di Tanah Suci.": "Your companion in the Holy Land.",
+      "Waktu Solat": "Prayer Times",
+      "Makkah & Madinah · Waktu Saudi (UTC+3)": "Makkah & Madinah · Saudi time (UTC+3)",
+      "Mulakan Panduan Umrah": "Start Umrah Guide",
+      "Ikuti langkah ibadah satu persatu": "Follow each step of worship",
+      "AKSES PANTAS": "QUICK ACCESS",
+      "Alat jemaah": "Pilgrim tools",
+      "Ibadah Umrah": "Umrah Worship",
+      "Panduan utama": "Essential guidance",
+      "Persediaan Jemaah": "Pilgrim Preparation",
+      "Sebelum & semasa perjalanan": "Before and during your journey",
+      "Ilmu & Rujukan": "Knowledge & References",
+      "Rujukan pantas": "Quick references",
+      "Alat Peribadi": "Personal Tools",
+      "Disimpan pada peranti": "Saved on this device",
+      "Panduan": "Guide",
+      "Doa & Zikir": "Prayers & Dhikr",
+      "Kaunter Tawaf": "Tawaf Counter",
+      "Kaunter Sa’ie": "Sa’i Counter",
+      "Jadual Saya": "My Schedule",
+      "Kad Kecemasan": "Emergency Card",
+      "Peringatan": "Reminders",
+      "Rukun & Wajib": "Pillars & Obligations",
+      "FAQ Umrah": "Umrah FAQ",
+      "Miqat & Peta": "Miqat & Map",
+      "Audio Doa": "Prayer Audio",
+      "Nota Saya": "My Notes",
+      "Mod Jemaah": "Pilgrim Mode",
+      "Bahasa": "Language",
+      "Utama": "Home",
+      "Doa": "Prayers",
+      "Lagi": "More",
+      "Semua Fungsi": "All Features",
+      "Pilihan Bahasa": "Language Settings",
+      "Pilihan bahasa untuk modul Smart Companion Fasa 3. Kandungan panduan ibadah dan doa asal masih dalam Bahasa Melayu; terjemahan penuh akan memerlukan semakan khusus.": "Choose Malay, Indonesian or English. Some religious guidance still requires translation review.",
+      "Simpan": "Save",
+      "Tambah Aktiviti": "Add Activity",
+      "Padam": "Delete",
+      "Nama": "Name",
+      "Tarikh": "Date",
+      "Masa": "Time",
+      "Butiran / lokasi": "Details / location",
+      "Sandaran & Pemulihan Data": "Backup & Restore Data",
+      "Mod Offline": "Offline Mode",
+      "Saiz Tulisan": "Font Size"
+    },
+    "id": {
+      "Teman ibadah anda di Tanah Suci.": "Pendamping ibadah Anda di Tanah Suci.",
+      "Waktu Solat": "Waktu Salat",
+      "Makkah & Madinah · Waktu Saudi (UTC+3)": "Makkah & Madinah · Waktu Saudi (UTC+3)",
+      "Mulakan Panduan Umrah": "Mulai Panduan Umrah",
+      "Ikuti langkah ibadah satu persatu": "Ikuti langkah ibadah satu per satu",
+      "AKSES PANTAS": "AKSES CEPAT",
+      "Alat jemaah": "Alat jemaah",
+      "Ibadah Umrah": "Ibadah Umrah",
+      "Panduan utama": "Panduan utama",
+      "Persediaan Jemaah": "Persiapan Jemaah",
+      "Sebelum & semasa perjalanan": "Sebelum & selama perjalanan",
+      "Ilmu & Rujukan": "Ilmu & Referensi",
+      "Rujukan pantas": "Referensi cepat",
+      "Alat Peribadi": "Alat Pribadi",
+      "Disimpan pada peranti": "Tersimpan di perangkat",
+      "Panduan": "Panduan",
+      "Doa & Zikir": "Doa & Zikir",
+      "Kaunter Tawaf": "Penghitung Tawaf",
+      "Kaunter Sa’ie": "Penghitung Sa’i",
+      "Jadual Saya": "Jadwal Saya",
+      "Kad Kecemasan": "Kartu Darurat",
+      "Peringatan": "Pengingat",
+      "Rukun & Wajib": "Rukun & Wajib",
+      "FAQ Umrah": "Tanya Jawab Umrah",
+      "Miqat & Peta": "Miqat & Peta",
+      "Audio Doa": "Audio Doa",
+      "Nota Saya": "Catatan Saya",
+      "Mod Jemaah": "Mode Jemaah",
+      "Bahasa": "Bahasa",
+      "Utama": "Beranda",
+      "Doa": "Doa",
+      "Lagi": "Lainnya",
+      "Semua Fungsi": "Semua Fitur",
+      "Pilihan Bahasa": "Pilihan Bahasa",
+      "Pilihan bahasa untuk modul Smart Companion Fasa 3. Kandungan panduan ibadah dan doa asal masih dalam Bahasa Melayu; terjemahan penuh akan memerlukan semakan khusus.": "Pilih bahasa Melayu, Indonesia, atau Inggris. Sebagian materi ibadah masih membutuhkan peninjauan terjemahan khusus.",
+      "Simpan": "Simpan",
+      "Tambah Aktiviti": "Tambah Kegiatan",
+      "Padam": "Hapus",
+      "Nama": "Nama",
+      "Tarikh": "Tanggal",
+      "Masa": "Waktu",
+      "Butiran / lokasi": "Detail / lokasi",
+      "Sandaran & Pemulihan Data": "Cadangkan & Pulihkan Data",
+      "Mod Offline": "Mode Offline",
+      "Saiz Tulisan": "Ukuran Huruf",
+      "Panduan Umrah": "Panduan Umrah",
+      "Lapan peringkat, mengikut turutan ibadah.": "Delapan tahap sesuai urutan ibadah.",
+      "Niat & Doa": "Niat & Doa",
+      "Nota Penting": "Catatan Penting",
+      "Persediaan Ihram": "Persiapan Ihram",
+      "Talbiah dan Perjalanan": "Talbiyah dan Perjalanan",
+      "Tawaf Tujuh Pusingan": "Tawaf Tujuh Putaran",
+      "Selepas Tawaf": "Setelah Tawaf",
+      "Menuju Safa": "Menuju Safa",
+      "Sa’ie Tujuh Perjalanan": "Sa’i Tujuh Perjalanan",
+      "Checklist Persediaan": "Daftar Periksa Persiapan",
+      "Tandakan persediaan yang sudah selesai. Disimpan pada peranti ini.": "Centang persiapan yang sudah selesai. Tersimpan di perangkat ini.",
+      "Pasport dan dokumen perjalanan": "Paspor dan dokumen perjalanan",
+      "Visa atau kelulusan perjalanan yang diperlukan": "Visa atau izin perjalanan yang diperlukan",
+      "Tiket penerbangan dan butiran hotel": "Tiket penerbangan dan detail hotel",
+      "Maklumat mutawif dan nombor waris": "Informasi pembimbing dan nomor keluarga",
+      "Pakaian ihram dan pakaian sesuai": "Pakaian ihram dan pakaian yang sesuai",
+      "Ubat-ubatan peribadi dan preskripsi": "Obat-obatan pribadi dan resep",
+      "Kelengkapan kebersihan dan beg kecil": "Perlengkapan kebersihan dan tas kecil",
+      "Semak panduan rukun dan wajib Umrah": "Periksa panduan rukun dan wajib Umrah",
+      "Semak maklumat miqat perjalanan": "Periksa informasi miqat perjalanan",
+      "Simpan salinan dokumen secara selamat": "Simpan salinan dokumen dengan aman",
+      "Kiraan disimpan secara automatik.": "Hitungan disimpan otomatis.",
+      "Kiraan tujuh dicapai. Sahkan sendiri ibadah anda.": "Tujuh hitungan tercapai. Pastikan sendiri ibadah Anda.",
+      "Soalan Lazim Umrah": "Pertanyaan Umum Umrah",
+      "Jadual Perjalanan": "Jadwal Perjalanan",
+      "Peringatan Aktiviti": "Pengingat Aktivitas",
+      "Simpan penerbangan, hotel, ziarah dan aktiviti. Semua maklumat hanya pada peranti ini.": "Simpan penerbangan, hotel, ziarah, dan kegiatan. Semua informasi hanya tersimpan di perangkat ini.",
+      "Percuma": "Gratis",
+      "Tanpa Iklan": "Tanpa Iklan",
+      "Tanpa Akaun": "Tanpa Akun",
+      "Kembali ke Utama": "Kembali ke Beranda",
+      "Pilih kemudahan SafaMarwah mengikut keperluan anda.": "Pilih fitur SafaMarwah sesuai kebutuhan Anda."
+    }
+  },
+  "smReligiousText": {
+    "en": {
+      "Ringkasan berdasarkan kerangka mazhab Syafi‘i yang lazim diamalkan di Malaysia. Bukan fatwa atau pengesahan hukum bagi kes individu.": "Summary based on the Shafi'i school commonly followed in Malaysia. This is not a fatwa or a ruling on an individual case.",
+      "5 Rukun Umrah": "Five Pillars of Umrah",
+      "Niat ihram Umrah": "Intention to enter ihram for Umrah",
+      "Tawaf mengelilingi Kaabah tujuh pusingan dengan syarat sah": "Seven circuits of tawaf around the Kaaba, fulfilling its conditions",
+      "Sa‘ie antara Safa dan Marwah tujuh perjalanan dengan syarat sah": "Seven walks of sa'i between Safa and Marwah, fulfilling its conditions",
+      "Bergunting atau bercukur (tahallul)": "Trimming or shaving the hair (tahallul)",
+      "Tertib menurut susunan rukun": "Performing the pillars in the required order",
+      "Wajib Umrah": "Obligations of Umrah",
+      "Berniat ihram di miqat yang ditetapkan bagi laluan": "Entering ihram at the designated miqat for your route",
+      "Menjaga larangan ihram sehingga tahallul": "Observing ihram restrictions until tahallul",
+      "Perbezaan Penting": "Important Differences",
+      "Rukun:": "Pillar:",
+      "Wajib:": "Obligation:",
+      "Sunat:": "Recommended:",
+      "Jawapan ringkas untuk pembelajaran, bukan nasihat hukum khusus.": "Brief answers for learning, not individual religious rulings.",
+      "Jika berkaitan kesahan ibadah, dam atau masalah kesihatan, rujuk mutawif dan pihak berkelayakan.": "For questions about worship validity, compensation (dam), or health, consult a qualified guide or professional.",
+      "Laluan dari Madinah": "Route from Madinah",
+      "Laluan dari arah Syam": "Route from the Levant",
+      "Laluan dari arah Najd": "Route from Najd",
+      "Laluan dari arah Yaman": "Route from Yemen",
+      "Laluan dari arah Iraq": "Route from Iraq",
+      "Rukun: perlu disempurnakan untuk kesahan Umrah. Wajib: meninggalkannya boleh menyebabkan kewajipan dam mengikut keadaan. Sunat: amalan digalakkan tetapi bukan rukun atau wajib.": "Pillars must be completed for a valid Umrah. Omitting an obligation may require compensation (dam), depending on the circumstances. Recommended acts are encouraged but are not pillars or obligations.",
+      "Antara larangan ihram termasuk penggunaan wangi-wangian selepas niat, memotong kuku atau rambut, dan larangan khusus berkaitan pakaian serta hubungan suami isteri. Terdapat pengecualian dan perincian hukum.": "Ihram restrictions include using perfume after entering ihram, cutting nails or hair, and specific restrictions on clothing and marital relations. Exceptions and legal details may apply.",
+      "Semak dengan mutawif atau pihak berautoriti agama untuk situasi khusus, dam, uzur dan perbezaan pandangan fiqh. Semakan ilmiah akhir kandungan aplikasi masih diperlukan.": "Consult a qualified guide or religious authority about exceptional situations, compensation, hardship and differences of legal opinion. Final scholarly review of the app content is still needed.",
+      "Bagi penerbangan terus ke Jeddah/Makkah, pastikan niat ihram dibuat sebelum melepasi miqat yang berkaitan. Sahkan dengan pengendali dan mutawif. Titik carian peta mungkin tidak tepat.": "For direct flights to Jeddah or Makkah, ensure you enter ihram before crossing the relevant miqat. Confirm with the operator and guide. Map search locations may be imprecise."
+    },
+    "id": {
+      "Ringkasan berdasarkan kerangka mazhab Syafi‘i yang lazim diamalkan di Malaysia. Bukan fatwa atau pengesahan hukum bagi kes individu.": "Ringkasan berdasarkan mazhab Syafi'i yang umum diamalkan di Malaysia. Ini bukan fatwa atau penetapan hukum untuk kasus individu.",
+      "5 Rukun Umrah": "Lima Rukun Umrah",
+      "Niat ihram Umrah": "Niat ihram Umrah",
+      "Tawaf mengelilingi Kaabah tujuh pusingan dengan syarat sah": "Tawaf mengelilingi Ka'bah tujuh putaran dengan memenuhi syarat sah",
+      "Sa‘ie antara Safa dan Marwah tujuh perjalanan dengan syarat sah": "Sa'i antara Safa dan Marwah tujuh perjalanan dengan memenuhi syarat sah",
+      "Bergunting atau bercukur (tahallul)": "Memotong atau mencukur rambut (tahallul)",
+      "Tertib menurut susunan rukun": "Tertib sesuai urutan rukun",
+      "Wajib Umrah": "Kewajiban Umrah",
+      "Berniat ihram di miqat yang ditetapkan bagi laluan": "Berniat ihram di miqat yang ditetapkan untuk rute perjalanan",
+      "Menjaga larangan ihram sehingga tahallul": "Menjaga larangan ihram hingga tahallul",
+      "Perbezaan Penting": "Perbedaan Penting",
+      "Rukun:": "Rukun:",
+      "Wajib:": "Wajib:",
+      "Sunat:": "Sunah:",
+      "Jawapan ringkas untuk pembelajaran, bukan nasihat hukum khusus.": "Jawaban singkat untuk pembelajaran, bukan nasihat hukum untuk kasus khusus.",
+      "Jika berkaitan kesahan ibadah, dam atau masalah kesihatan, rujuk mutawif dan pihak berkelayakan.": "Untuk masalah keabsahan ibadah, dam, atau kesehatan, konsultasikan kepada pembimbing dan pihak yang kompeten.",
+      "Laluan dari Madinah": "Rute dari Madinah",
+      "Laluan dari arah Syam": "Rute dari arah Syam",
+      "Laluan dari arah Najd": "Rute dari arah Najd",
+      "Laluan dari arah Yaman": "Rute dari arah Yaman",
+      "Laluan dari arah Iraq": "Rute dari arah Irak",
+      "Rukun: perlu disempurnakan untuk kesahan Umrah. Wajib: meninggalkannya boleh menyebabkan kewajipan dam mengikut keadaan. Sunat: amalan digalakkan tetapi bukan rukun atau wajib.": "Rukun harus dipenuhi agar Umrah sah. Meninggalkan kewajiban dapat menyebabkan dam sesuai kondisi. Amalan sunah dianjurkan tetapi bukan rukun atau wajib.",
+      "Antara larangan ihram termasuk penggunaan wangi-wangian selepas niat, memotong kuku atau rambut, dan larangan khusus berkaitan pakaian serta hubungan suami isteri. Terdapat pengecualian dan perincian hukum.": "Larangan ihram meliputi penggunaan wewangian setelah niat, memotong kuku atau rambut, serta larangan khusus terkait pakaian dan hubungan suami istri. Ada pengecualian dan rincian hukum.",
+      "Semak dengan mutawif atau pihak berautoriti agama untuk situasi khusus, dam, uzur dan perbezaan pandangan fiqh. Semakan ilmiah akhir kandungan aplikasi masih diperlukan.": "Konsultasikan keadaan khusus, dam, uzur, dan perbedaan pandangan fikih kepada pembimbing atau otoritas agama. Tinjauan ilmiah akhir konten aplikasi masih diperlukan.",
+      "Bagi penerbangan terus ke Jeddah/Makkah, pastikan niat ihram dibuat sebelum melepasi miqat yang berkaitan. Sahkan dengan pengendali dan mutawif. Titik carian peta mungkin tidak tepat.": "Untuk penerbangan langsung ke Jeddah/Makkah, pastikan niat ihram dilakukan sebelum melewati miqat yang terkait. Konfirmasikan kepada operator dan pembimbing. Titik pencarian peta mungkin kurang tepat."
+    }
+  },
+  "smDynamicText": {
+    "en": {
+      "← Utama": "← Home",
+      "← Kembali": "← Back",
+      "Simpan Nota": "Save Notes",
+      "Simpan": "Save",
+      "Padam": "Delete",
+      "Tambah": "Add",
+      "Tambah Aktiviti": "Add Activity",
+      "Set Semula": "Reset",
+      "Set semula": "Reset",
+      "Kembali": "Back",
+      "Tutup": "Close",
+      "Tutup laporan": "Close report",
+      "Semak": "Check",
+      "Semak Offline": "Check Offline",
+      "Muat Turun": "Download",
+      "Pulihkan": "Restore",
+      "Import": "Import",
+      "Eksport": "Export",
+      "Mainkan": "Play",
+      "Henti": "Stop",
+      "▶ Mainkan": "▶ Play",
+      "■ Henti": "■ Stop",
+      "Pilih bacaan": "Choose recitation",
+      "Audio Doa & Zikir": "Prayer & Dhikr Audio",
+      "Cari soalan atau jawapan...": "Search questions or answers...",
+      "Cari soalan lazim": "Search FAQs",
+      "Tiada soalan sepadan.": "No matching questions.",
+      "Soalan Lazim Umrah": "Umrah FAQs",
+      "Nota berjaya disimpan pada peranti ini.": "Notes saved on this device.",
+      "Kiraan disimpan secara automatik.": "Count saved automatically.",
+      "Seterusnya: Marwah ke Safa.": "Next: Marwah to Safa.",
+      "Seterusnya: Safa ke Marwah.": "Next: Safa to Marwah.",
+      "Kiraan tujuh dicapai. Sahkan sendiri ibadah anda.": "Seven counts reached. Verify your worship yourself.",
+      "Kiraan": "Count",
+      "Pusingan": "Circuits",
+      "Perjalanan": "Walks",
+      "Peringatan Hari Ini": "Today’s Reminders",
+      "Kad Bantuan Jemaah": "Pilgrim Assistance Card",
+      "SAFAMARWAH · KAD BANTUAN JEMAAH": "SAFAMARWAH · PILGRIM ASSISTANCE CARD",
+      "Jemaah": "Pilgrim",
+      "Waris": "Emergency Contact",
+      "Telefon Hotel": "Hotel Phone",
+      "Maklumat disediakan oleh pemilik peranti. Bukan dokumen pengenalan rasmi.": "Information provided by the device owner. Not an official identity document.",
+      "Pilih fail sandaran": "Choose backup file",
+      "Sandaran & Pemulihan": "Backup & Restore",
+      "Lindungi Data Jemaah": "Protect Pilgrim Data",
+      "Pulihkan Sandaran": "Restore Backup",
+      "↓ Muat Turun Sandaran JSON": "↓ Download JSON Backup",
+      "Pilih fail sandaran JSON": "Choose JSON backup file",
+      "Mod Offline": "Offline Mode",
+      "Simpan penerbangan, hotel, ziarah dan aktiviti. Semua maklumat hanya pada peranti ini.": "Save flights, hotels, visits and activities. All information stays on this device.",
+      "Peringatan dipaparkan apabila aplikasi dibuka. Ia tidak menghantar notifikasi automatik semasa aplikasi ditutup.": "Reminders appear when the app is open. They do not send automatic notifications while it is closed.",
+      "Pilih Bahasa Melayu, Bahasa Indonesia atau English. Sebahagian kandungan ibadah masih memerlukan semakan terjemahan.": "Choose Malay, Indonesian or English. Some religious content still needs translation review.",
+      "Contoh: Penerbangan ke Jeddah": "Example: Flight to Jeddah",
+      "Contoh: Berkumpul di lobi": "Example: Meet in the lobby",
+      "Butiran / lokasi": "Details / location",
+      "Panduan ringkas ini bukan pengganti kursus Umrah atau bimbingan mutawif. Rukun dan wajib Umrah perlu dipenuhi; rujuk pembimbing bagi kes khas.": "This brief guide does not replace an Umrah course or a qualified guide. Consult your guide for special circumstances.",
+      "Senarai ini panduan umum. Keperluan dokumen dan perjalanan perlu disahkan dengan pihak berkaitan.": "This is a general checklist. Confirm travel and document requirements with the relevant authorities.",
+      "Buka carian lokasi dalam peta ↗": "Open location search on map ↗",
+      "Kenali miqat berdasarkan laluan perjalanan. Pautan peta memerlukan internet dan tidak menentukan miqat secara automatik.": "Find the miqat for your travel route. Map links require internet and do not determine miqat automatically.",
+      "Audio ini menggunakan suara sintesis peranti, bukan rakaman qari. Sebutan Arab dan tajwid mungkin tidak tepat; semak dengan guru.": "This audio uses device-generated speech, not a reciter recording. Arabic pronunciation and tajwid may be inaccurate; consult a teacher.",
+      "Fungsi audio bergantung pada sokongan suara Arab oleh peranti dan mungkin tidak tersedia secara offline.": "Audio requires Arabic speech support on your device and may not work offline.",
+      "Audio dihentikan.": "Audio stopped.",
+      "Peranti ini tidak menyokong suara sintesis.": "This device does not support synthesized speech."
+    },
+    "id": {
+      "← Utama": "← Beranda",
+      "← Kembali": "← Kembali",
+      "Simpan Nota": "Simpan Catatan",
+      "Simpan": "Simpan",
+      "Padam": "Hapus",
+      "Tambah": "Tambah",
+      "Tambah Aktiviti": "Tambah Kegiatan",
+      "Set Semula": "Atur Ulang",
+      "Set semula": "Atur ulang",
+      "Kembali": "Kembali",
+      "Tutup": "Tutup",
+      "Tutup laporan": "Tutup laporan",
+      "Semak": "Periksa",
+      "Semak Offline": "Periksa Offline",
+      "Muat Turun": "Unduh",
+      "Pulihkan": "Pulihkan",
+      "Import": "Impor",
+      "Eksport": "Ekspor",
+      "Mainkan": "Putar",
+      "Henti": "Berhenti",
+      "▶ Mainkan": "▶ Putar",
+      "■ Henti": "■ Berhenti",
+      "Pilih bacaan": "Pilih bacaan",
+      "Audio Doa & Zikir": "Audio Doa & Zikir",
+      "Cari soalan atau jawapan...": "Cari pertanyaan atau jawaban...",
+      "Cari soalan lazim": "Cari tanya jawab",
+      "Tiada soalan sepadan.": "Tidak ada pertanyaan yang cocok.",
+      "Nota berjaya disimpan pada peranti ini.": "Catatan berhasil disimpan di perangkat ini.",
+      "Kiraan disimpan secara automatik.": "Hitungan disimpan otomatis.",
+      "Seterusnya: Marwah ke Safa.": "Berikutnya: Marwah ke Safa.",
+      "Seterusnya: Safa ke Marwah.": "Berikutnya: Safa ke Marwah.",
+      "Kiraan tujuh dicapai. Sahkan sendiri ibadah anda.": "Tujuh hitungan tercapai. Pastikan sendiri ibadah Anda.",
+      "Kiraan": "Hitungan",
+      "Pusingan": "Putaran",
+      "Perjalanan": "Perjalanan",
+      "Peringatan Hari Ini": "Pengingat Hari Ini",
+      "SAFAMARWAH · KAD BANTUAN JEMAAH": "SAFAMARWAH · KARTU BANTUAN JEMAAH",
+      "Jemaah": "Jemaah",
+      "Waris": "Keluarga",
+      "Telefon Hotel": "Telepon Hotel",
+      "Maklumat disediakan oleh pemilik peranti. Bukan dokumen pengenalan rasmi.": "Informasi diberikan oleh pemilik perangkat. Bukan dokumen identitas resmi.",
+      "Pilih fail sandaran": "Pilih berkas cadangan",
+      "Sandaran & Pemulihan": "Cadangkan & Pulihkan",
+      "Lindungi Data Jemaah": "Lindungi Data Jemaah",
+      "Pulihkan Sandaran": "Pulihkan Cadangan",
+      "↓ Muat Turun Sandaran JSON": "↓ Unduh Cadangan JSON",
+      "Pilih fail sandaran JSON": "Pilih berkas cadangan JSON",
+      "Peringatan dipaparkan apabila aplikasi dibuka. Ia tidak menghantar notifikasi automatik semasa aplikasi ditutup.": "Pengingat ditampilkan saat aplikasi dibuka. Tidak ada notifikasi otomatis ketika aplikasi ditutup.",
+      "Pilih Bahasa Melayu, Bahasa Indonesia atau English. Sebahagian kandungan ibadah masih memerlukan semakan terjemahan.": "Pilih Bahasa Melayu, Bahasa Indonesia, atau Inggris. Sebagian materi ibadah masih perlu ditinjau terjemahannya.",
+      "Contoh: Penerbangan ke Jeddah": "Contoh: Penerbangan ke Jeddah",
+      "Contoh: Berkumpul di lobi": "Contoh: Berkumpul di lobi",
+      "Senarai ini panduan umum. Keperluan dokumen dan perjalanan perlu disahkan dengan pihak berkaitan.": "Daftar ini merupakan panduan umum. Persyaratan dokumen dan perjalanan harus dikonfirmasi kepada pihak terkait.",
+      "Buka carian lokasi dalam peta ↗": "Buka pencarian lokasi di peta ↗",
+      "Kenali miqat berdasarkan laluan perjalanan. Pautan peta memerlukan internet dan tidak menentukan miqat secara automatik.": "Kenali miqat berdasarkan rute perjalanan. Tautan peta memerlukan internet dan tidak menentukan miqat secara otomatis.",
+      "Audio ini menggunakan suara sintesis peranti, bukan rakaman qari. Sebutan Arab dan tajwid mungkin tidak tepat; semak dengan guru.": "Audio menggunakan suara sintetis perangkat, bukan rekaman qari. Pengucapan Arab dan tajwid mungkin kurang tepat; konsultasikan dengan guru.",
+      "Fungsi audio bergantung pada sokongan suara Arab oleh peranti dan mungkin tidak tersedia secara offline.": "Audio bergantung pada dukungan suara Arab perangkat dan mungkin tidak tersedia secara offline.",
+      "Audio dihentikan.": "Audio dihentikan.",
+      "Peranti ini tidak menyokong suara sintesis.": "Perangkat ini tidak mendukung suara sintetis."
+    }
+  },
+  "smHomepageLabels": {
+    "en": {
+      "SAFAMARWAH · LIVE PRAYER TIMES": "SAFAMARWAH · LIVE PRAYER TIMES",
+      "SAFAMARWAH · UMRAH COMPANION": "SAFAMARWAH · UMRAH COMPANION",
+      "Memuat waktu solat…": "Loading prayer times…",
+      "Waktu anggaran berdasarkan kaedah Umm al-Qura. Semak pengumuman masjid untuk waktu iqamah.": "Estimated times using the Umm al-Qura method. Check mosque announcements for iqamah times.",
+      "Panduan pembelajaran Umrah. Rujuk mutawif bagi persoalan hukum dan kesahan ibadah.": "An Umrah learning guide. Consult a qualified guide about religious rulings and the validity of worship.",
+      "Sebelum & semasa perjalanan": "Before & during your journey",
+      "Disimpan pada peranti": "Saved on your device",
+      "Panduan utama": "Main guide",
+      "Rujukan pantas": "Quick references",
+      "Alat jemaah": "Pilgrim tools",
+      "Kemas kini waktu solat": "Refresh prayer times",
+      "Kemas kini": "Refresh"
+    },
+    "id": {
+      "SAFAMARWAH · LIVE PRAYER TIMES": "SAFAMARWAH · WAKTU SALAT TERKINI",
+      "Memuat waktu solat…": "Memuat waktu salat…",
+      "Waktu anggaran berdasarkan kaedah Umm al-Qura. Semak pengumuman masjid untuk waktu iqamah.": "Perkiraan waktu menggunakan metode Umm al-Qura. Periksa pengumuman masjid untuk waktu ikamah.",
+      "Panduan pembelajaran Umrah. Rujuk mutawif bagi persoalan hukum dan kesahan ibadah.": "Panduan belajar Umrah. Konsultasikan masalah hukum dan keabsahan ibadah kepada pembimbing.",
+      "Sebelum & semasa perjalanan": "Sebelum & selama perjalanan",
+      "Disimpan pada peranti": "Disimpan di perangkat",
+      "Panduan utama": "Panduan utama",
+      "Rujukan pantas": "Referensi cepat",
+      "Alat jemaah": "Alat jemaah",
+      "Kemas kini waktu solat": "Perbarui waktu salat",
+      "Kemas kini": "Perbarui"
+    }
+  },
+  "smGuideStepsEn": [
+    [
+      "Preparing for Ihram",
+      "Bathing, ihram clothing, miqat and intention"
+    ],
+    [
+      "Talbiyah and Journey",
+      "Talbiyah and travel to Makkah"
+    ],
+    [
+      "Al-Masjid al-Haram",
+      "Entering the mosque and seeing the Kaaba"
+    ],
+    [
+      "Seven Circuits of Tawaf",
+      "Tawaf guidance and recommended remembrance"
+    ],
+    [
+      "After Tawaf",
+      "Recommended tawaf prayer and Zamzam"
+    ],
+    [
+      "Heading to Safa",
+      "Preparing to begin sa'i"
+    ],
+    [
+      "Seven Walks of Sa'i",
+      "From Safa to Marwah until the seventh walk"
+    ],
+    [
+      "Tahallul",
+      "Shaving or trimming hair and completing Umrah"
+    ]
+  ],
+  "smGuideStepsId": [
+    [
+      "Persiapan Ihram",
+      "Mandi, pakaian ihram, miqat, dan niat"
+    ],
+    [
+      "Talbiyah dan Perjalanan",
+      "Talbiyah dan perjalanan menuju Makkah"
+    ],
+    [
+      "Masjidil Haram",
+      "Masuk masjid dan melihat Ka'bah"
+    ],
+    [
+      "Tawaf Tujuh Putaran",
+      "Panduan tawaf dan zikir pilihan"
+    ],
+    [
+      "Setelah Tawaf",
+      "Salat sunah tawaf dan Zamzam"
+    ],
+    [
+      "Menuju Safa",
+      "Persiapan memulai sa'i"
+    ],
+    [
+      "Sa'i Tujuh Perjalanan",
+      "Safa ke Marwah hingga perjalanan ketujuh"
+    ],
+    [
+      "Tahallul",
+      "Mencukur atau memotong rambut dan menyelesaikan Umrah"
+    ]
+  ],
+  "smGuideLabels": {
+    "en": {
+      "Lapan peringkat, mengikut turutan ibadah.": "Eight stages in the order of Umrah rituals.",
+      "Langkah": "Step",
+      "daripada 8": "of 8",
+      "Pemandangan Kaabah": "View of the Kaaba",
+      "Niat & Doa": "Intention & Prayers",
+      "Nota Penting": "Important Notes",
+      "← Sebelum": "← Previous",
+      "Seterusnya →": "Next →",
+      "Tamat Panduan ✓": "Finish Guide ✓",
+      "Tiada bacaan khusus yang diwajibkan untuk langkah ini. Boleh berdoa dan berzikir dengan bacaan yang baik.": "No specific recitation is obligatory at this stage. You may make appropriate supplications and remembrance.",
+      "Umrah Selesai": "Umrah Completed",
+      "Panduan Selesai Dibaca": "Guide Reading Completed",
+      "Anda telah selesai membaca lapan langkah panduan. Ini bukan pengesahan kesahan Umrah. Pastikan semua rukun dan wajib telah dipenuhi serta rujuk mutawif jika ada keraguan. Semoga Allah menerima ibadah anda.": "You have read all eight steps. This does not confirm that your Umrah is valid. Ensure all pillars and obligations are fulfilled, and consult a qualified guide if unsure. May Allah accept your worship.",
+      "Kembali ke Panduan": "Return to Guide",
+      "Rujukan:": "Reference:"
+    },
+    "id": {
+      "Lapan peringkat, mengikut turutan ibadah.": "Delapan tahap sesuai urutan ibadah Umrah.",
+      "Langkah": "Langkah",
+      "daripada 8": "dari 8",
+      "Pemandangan Kaabah": "Pemandangan Ka'bah",
+      "Niat & Doa": "Niat & Doa",
+      "Nota Penting": "Catatan Penting",
+      "← Sebelum": "← Sebelumnya",
+      "Seterusnya →": "Berikutnya →",
+      "Tamat Panduan ✓": "Selesai Panduan ✓",
+      "Tiada bacaan khusus yang diwajibkan untuk langkah ini. Boleh berdoa dan berzikir dengan bacaan yang baik.": "Tidak ada bacaan khusus yang diwajibkan pada tahap ini. Jemaah boleh berdoa dan berzikir dengan bacaan yang baik.",
+      "Umrah Selesai": "Umrah Selesai",
+      "Panduan Selesai Dibaca": "Panduan Selesai Dibaca",
+      "Anda telah selesai membaca lapan langkah panduan. Ini bukan pengesahan kesahan Umrah. Pastikan semua rukun dan wajib telah dipenuhi serta rujuk mutawif jika ada keraguan. Semoga Allah menerima ibadah anda.": "Anda telah selesai membaca delapan langkah panduan. Ini bukan pengesahan keabsahan Umrah. Pastikan semua rukun dan kewajiban terpenuhi serta konsultasikan kepada pembimbing jika ragu. Semoga Allah menerima ibadah Anda.",
+      "Kembali ke Panduan": "Kembali ke Panduan",
+      "Rujukan:": "Referensi:"
+    }
+  },
+  "smPrayerPageLabels": {
+    "en": {
+      "Koleksi Doa": "Prayer Collection",
+      "Doa al-Quran dan zikir bersumberkan hadis. Tiada doa khusus wajib untuk setiap pusingan.": "Quranic supplications and remembrance sourced from hadith. No specific prayer is obligatory for each circuit.",
+      "Cari doa atau maksud...": "Search prayers or meanings...",
+      "Cari doa": "Search prayers",
+      "Semua": "All",
+      "Al-Quran": "Quran",
+      "Zikir Sunnah": "Sunnah Remembrance",
+      "Rujukan:": "Reference:",
+      "Tiada doa ditemui.": "No prayers found.",
+      "Rujukan doa disediakan untuk pembelajaran. Transliterasi hanyalah bantuan sebutan; utamakan bacaan Arab yang disemak guru. Semakan ilmiah akhir masih diperlukan sebelum dijadikan rujukan rasmi.": "Prayer references are provided for learning. Transliteration is only a pronunciation aid; prioritize Arabic recitation checked by a teacher. Final scholarly review is required before official use."
+    },
+    "id": {
+      "Koleksi Doa": "Kumpulan Doa",
+      "Doa al-Quran dan zikir bersumberkan hadis. Tiada doa khusus wajib untuk setiap pusingan.": "Doa dari Al-Qur'an dan zikir yang bersumber dari hadis. Tidak ada doa khusus yang wajib pada setiap putaran.",
+      "Cari doa atau maksud...": "Cari doa atau artinya...",
+      "Cari doa": "Cari doa",
+      "Semua": "Semua",
+      "Al-Quran": "Al-Qur'an",
+      "Zikir Sunnah": "Zikir Sunah",
+      "Rujukan:": "Referensi:",
+      "Tiada doa ditemui.": "Tidak ada doa yang ditemukan.",
+      "Rujukan doa disediakan untuk pembelajaran. Transliterasi hanyalah bantuan sebutan; utamakan bacaan Arab yang disemak guru. Semakan ilmiah akhir masih diperlukan sebelum dijadikan rujukan rasmi.": "Referensi doa disediakan untuk pembelajaran. Transliterasi hanya membantu pelafalan; utamakan bacaan Arab yang diperiksa guru. Peninjauan ilmiah akhir diperlukan sebelum dijadikan rujukan resmi."
+    }
+  },
+  "smCoverageLabels": {
+    "en": {
+      "Pilihan Bahasa": "Language Settings",
+      "Bahasa": "Language",
+      "Bahasa Melayu": "Malay",
+      "Bahasa Indonesia": "Indonesian",
+      "English": "English",
+      "Artikel & Ilmu": "Articles & Knowledge",
+      "ARTIKEL & ILMU": "ARTICLES & KNOWLEDGE",
+      "Artikel Terkini": "Latest Articles",
+      "Lihat Semua ›": "View All ›",
+      "← Semua Artikel": "← All Articles",
+      "Cari artikel...": "Search articles...",
+      "Cari artikel": "Search articles",
+      "Memuatkan artikel…": "Loading articles…",
+      "Tiada artikel sepadan.": "No matching articles.",
+      "Simpan artikel": "Bookmark article",
+      "Buang tanda simpan": "Remove bookmark",
+      "Kongsi": "Share",
+      "Pautan artikel disalin": "Article link copied",
+      "Checklist Persediaan": "Preparation Checklist",
+      "Tandakan persediaan yang sudah selesai. Disimpan pada peranti ini.": "Tick off completed preparations. Saved on this device.",
+      "Senarai ini panduan umum. Keperluan dokumen dan perjalanan perlu disahkan dengan pihak berkaitan.": "This is general guidance. Confirm document and travel requirements with the relevant authorities.",
+      "Mod Jemaah": "Pilgrim Mode",
+      "Paparan mesra jemaah": "Pilgrim-friendly display",
+      "Aktifkan Mod Jemaah": "Enable Pilgrim Mode",
+      "Matikan Mod Jemaah": "Disable Pilgrim Mode",
+      "Bookmark Panduan": "Guide Bookmarks",
+      "Pilih langkah untuk disimpan dan dibuka semula dengan pantas.": "Save guide steps for quick access.",
+      "Nota Saya": "My Notes",
+      "Catatan peribadi": "Personal notes",
+      "Panduan ringkas ini bukan pengganti kursus Umrah atau bimbingan mutawif. Rukun dan wajib Umrah perlu dipenuhi; rujuk pembimbing bagi kes khas.": "This brief guide does not replace an Umrah course or qualified guidance. Fulfil the pillars and obligations, and consult a guide for special cases.",
+      "Audio Doa": "Supplication Audio",
+      "Pilih bacaan": "Choose recitation",
+      "Mainkan": "Play",
+      "Henti": "Stop",
+      "Jadual Saya": "My Schedule",
+      "Kad Kecemasan": "Emergency Card",
+      "Peringatan": "Reminders",
+      "Rukun & Wajib": "Pillars & Obligations",
+      "FAQ Umrah": "Umrah FAQ",
+      "Miqat & Peta": "Miqat & Map",
+      "Semua Fungsi": "All Features",
+      "Kad Saya": "My Card",
+      "Lagi": "More",
+      "Utama": "Home",
+      "Panduan": "Guide",
+      "Doa": "Prayers",
+      "Simpan": "Save",
+      "Cetak / Simpan PDF": "Print / Save PDF",
+      "Maklumat tambahan (bukan maklumat sulit)": "Additional details (not sensitive information)",
+      "Pilih Bahasa Melayu, Bahasa Indonesia atau English. Sebahagian kandungan ibadah masih memerlukan semakan terjemahan.": "Choose Malay, Indonesian or English. Some religious content still needs translation review."
+    },
+    "id": {
+      "Pilihan Bahasa": "Pilihan Bahasa",
+      "Bahasa": "Bahasa",
+      "Bahasa Melayu": "Bahasa Melayu",
+      "Bahasa Indonesia": "Bahasa Indonesia",
+      "Artikel & Ilmu": "Artikel & Pengetahuan",
+      "ARTIKEL & ILMU": "ARTIKEL & PENGETAHUAN",
+      "Artikel Terkini": "Artikel Terbaru",
+      "Lihat Semua ›": "Lihat Semua ›",
+      "← Semua Artikel": "← Semua Artikel",
+      "Cari artikel...": "Cari artikel...",
+      "Memuatkan artikel…": "Memuat artikel…",
+      "Tiada artikel sepadan.": "Tidak ada artikel yang cocok.",
+      "Simpan artikel": "Simpan artikel",
+      "Buang tanda simpan": "Hapus penanda",
+      "Checklist Persediaan": "Daftar Persiapan",
+      "Tandakan persediaan yang sudah selesai. Disimpan pada peranti ini.": "Tandai persiapan yang sudah selesai. Disimpan di perangkat ini.",
+      "Senarai ini panduan umum. Keperluan dokumen dan perjalanan perlu disahkan dengan pihak berkaitan.": "Daftar ini merupakan panduan umum. Persyaratan dokumen dan perjalanan perlu dikonfirmasi kepada pihak terkait.",
+      "Mod Jemaah": "Mode Jemaah",
+      "Paparan mesra jemaah": "Tampilan ramah jemaah",
+      "Aktifkan Mod Jemaah": "Aktifkan Mode Jemaah",
+      "Matikan Mod Jemaah": "Nonaktifkan Mode Jemaah",
+      "Bookmark Panduan": "Penanda Panduan",
+      "Pilih langkah untuk disimpan dan dibuka semula dengan pantas.": "Simpan langkah panduan agar mudah dibuka kembali.",
+      "Nota Saya": "Catatan Saya",
+      "Catatan peribadi": "Catatan pribadi",
+      "Panduan ringkas ini bukan pengganti kursus Umrah atau bimbingan mutawif. Rukun dan wajib Umrah perlu dipenuhi; rujuk pembimbing bagi kes khas.": "Panduan singkat ini tidak menggantikan kursus Umrah atau bimbingan mutawif. Penuhi rukun dan kewajiban Umrah; konsultasikan kasus khusus dengan pembimbing.",
+      "Audio Doa": "Audio Doa",
+      "Pilih bacaan": "Pilih bacaan",
+      "Mainkan": "Putar",
+      "Henti": "Hentikan",
+      "Jadual Saya": "Jadwal Saya",
+      "Kad Kecemasan": "Kartu Darurat",
+      "Peringatan": "Pengingat",
+      "Rukun & Wajib": "Rukun & Wajib",
+      "FAQ Umrah": "FAQ Umrah",
+      "Miqat & Peta": "Miqat & Peta",
+      "Semua Fungsi": "Semua Fitur",
+      "Kad Saya": "Kartu Saya",
+      "Lagi": "Lainnya",
+      "Utama": "Beranda",
+      "Panduan": "Panduan",
+      "Doa": "Doa",
+      "Simpan": "Simpan",
+      "Cetak / Simpan PDF": "Cetak / Simpan PDF",
+      "Maklumat tambahan (bukan maklumat sulit)": "Informasi tambahan (bukan informasi sensitif)"
+    }
+  },
+  "smArticleButtonLabels": {
+    "en": {
+      "Baca Lagi": "Read More",
+      "← Semua Artikel": "← All Articles",
+      "Simpan artikel": "Save article",
+      "Buang tanda simpan": "Remove bookmark",
+      "Kongsi artikel": "Share article",
+      "Pautan artikel disalin": "Article link copied",
+      "Salin pautan artikel": "Copy article link",
+      "SafaMarwah · Artikel & Ilmu": "SafaMarwah · Articles & Knowledge",
+      "ARTIKEL & ILMU": "ARTICLES & KNOWLEDGE"
+    },
+    "id": {
+      "Baca Lagi": "Baca Selengkapnya",
+      "← Semua Artikel": "← Semua Artikel",
+      "Simpan artikel": "Simpan artikel",
+      "Buang tanda simpan": "Hapus penanda",
+      "Kongsi artikel": "Bagikan artikel",
+      "Pautan artikel disalin": "Tautan artikel disalin",
+      "Salin pautan artikel": "Salin tautan artikel",
+      "SafaMarwah · Artikel & Ilmu": "SafaMarwah · Artikel & Pengetahuan",
+      "ARTIKEL & ILMU": "ARTIKEL & PENGETAHUAN"
+    }
+  },
+  "smHomepageFullLabels": {
+    "en": {
+      "Perjalanan": "Journey",
+      "Umrah Anda": "Journey",
+      "Bermula di Sini": "Starts Here",
+      "Panduan lengkap, sahih dan mudah difahami untuk setiap langkah ibadah anda.": "Clear, reliable guidance for every step of your worship.",
+      "Panduan": "Guide",
+      "Umrah": "Umrah",
+      "Checklist": "Checklist",
+      "Kecemasan": "Emergency",
+      "(SOS)": "(SOS)",
+      "Cari": "Search",
+      "Cari panduan atau doa": "Search guides or supplications",
+      "Cari panduan, doa atau topik...": "Search guides, prayers or topics...",
+      "Mulakan carian": "Start search",
+      "Akses pantas": "Quick access",
+      "Waktu Saudi (UTC+3)": "Saudi time (UTC+3)",
+      "Kad Umrah Digital": "Digital Umrah Card",
+      "Akan tersedia selepas pengaktifan oleh agensi.": "Available once activated by the agency.",
+      "PANDUAN & ALAT JEMAAH": "GUIDES & PILGRIM TOOLS",
+      "Ibadah Umrah": "Umrah Worship",
+      "Langkah demi langkah": "Step-by-step guide",
+      "Doa & Zikir": "Prayers & Dhikr",
+      "Harian & semasa umrah": "Daily & during Umrah",
+      "Persediaan Jemaah": "Pilgrim Preparation",
+      "Senarai semak": "Checklist",
+      "Atur perjalanan": "Plan your journey",
+      "Maklumat penting": "Important information",
+      "Notifikasi ibadah": "Worship reminders",
+      "Ilmu & Rujukan": "Knowledge & References",
+      "Asas umrah": "Umrah essentials",
+      "Soalan lazim": "Frequently asked questions",
+      "Lokasi & panduan": "Locations & guidance",
+      "Dengar & ikuti": "Listen & follow",
+      "Alat Peribadi": "Personal Tools",
+      "Simpan rujukan": "Save references",
+      "Pilihan bahasa": "Language options",
+      "Artikel Terkini": "Latest Articles",
+      "Lihat Semua ›": "View All ›",
+      "Memuatkan artikel…": "Loading articles…",
+      "Utama": "Home",
+      "Lagi": "More",
+      "Kad Saya": "My Card",
+      "Doa": "Prayers",
+      "Waktu Solat": "Prayer Times",
+      "Makkah": "Makkah",
+      "Madinah": "Madinah",
+      "Mod Jemaah": "Pilgrim Mode",
+      "Peringatan": "Reminders",
+      "Nota Saya": "My Notes",
+      "Jadual Saya": "My Schedule",
+      "Kad Kecemasan": "Emergency Card",
+      "Rukun & Wajib": "Pillars & Obligations",
+      "FAQ Umrah": "Umrah FAQ",
+      "Miqat & Peta": "Miqat & Map",
+      "Audio Doa": "Prayer Audio",
+      "Bookmark": "Bookmarks",
+      "Bahasa": "Language",
+      "Alat jemaah": "Pilgrim tools",
+      "Panduan utama": "Main guide",
+      "Rujukan pantas": "Quick references",
+      "Disimpan pada peranti": "Saved on this device",
+      "Sebelum & semasa perjalanan": "Before & during the journey",
+      "Catatan peribadi": "Personal notes",
+      "Paparan mesra jemaah": "Pilgrim-friendly view"
+    },
+    "id": {
+      "Perjalanan": "Perjalanan",
+      "Umrah Anda": "Umrah Anda",
+      "Bermula di Sini": "Dimulai di Sini",
+      "Panduan lengkap, sahih dan mudah difahami untuk setiap langkah ibadah anda.": "Panduan lengkap, tepercaya, dan mudah dipahami untuk setiap langkah ibadah Anda.",
+      "Panduan": "Panduan",
+      "Umrah": "Umrah",
+      "Checklist": "Daftar Periksa",
+      "Kecemasan": "Darurat",
+      "Cari": "Cari",
+      "Cari panduan atau doa": "Cari panduan atau doa",
+      "Cari panduan, doa atau topik...": "Cari panduan, doa, atau topik...",
+      "Mulakan carian": "Mulai pencarian",
+      "Akses pantas": "Akses cepat",
+      "Waktu Saudi (UTC+3)": "Waktu Arab Saudi (UTC+3)",
+      "Kad Umrah Digital": "Kartu Umrah Digital",
+      "Akan tersedia selepas pengaktifan oleh agensi.": "Tersedia setelah diaktifkan oleh agen.",
+      "PANDUAN & ALAT JEMAAH": "PANDUAN & ALAT JEMAAH",
+      "Ibadah Umrah": "Ibadah Umrah",
+      "Langkah demi langkah": "Langkah demi langkah",
+      "Doa & Zikir": "Doa & Zikir",
+      "Harian & semasa umrah": "Harian & selama umrah",
+      "Persediaan Jemaah": "Persiapan Jemaah",
+      "Senarai semak": "Daftar periksa",
+      "Atur perjalanan": "Atur perjalanan",
+      "Maklumat penting": "Informasi penting",
+      "Notifikasi ibadah": "Pengingat ibadah",
+      "Ilmu & Rujukan": "Ilmu & Referensi",
+      "Asas umrah": "Dasar-dasar umrah",
+      "Soalan lazim": "Pertanyaan umum",
+      "Lokasi & panduan": "Lokasi & panduan",
+      "Dengar & ikuti": "Dengarkan & ikuti",
+      "Alat Peribadi": "Alat Pribadi",
+      "Simpan rujukan": "Simpan referensi",
+      "Pilihan bahasa": "Pilihan bahasa",
+      "Artikel Terkini": "Artikel Terbaru",
+      "Lihat Semua ›": "Lihat Semua ›",
+      "Memuatkan artikel…": "Memuat artikel…",
+      "Utama": "Beranda",
+      "Lagi": "Lainnya",
+      "Kad Saya": "Kartu Saya",
+      "Doa": "Doa",
+      "Waktu Solat": "Waktu Salat",
+      "Makkah": "Makkah",
+      "Madinah": "Madinah",
+      "Mod Jemaah": "Mode Jemaah",
+      "Peringatan": "Pengingat",
+      "Nota Saya": "Catatan Saya",
+      "Jadual Saya": "Jadwal Saya",
+      "Kad Kecemasan": "Kartu Darurat",
+      "Rukun & Wajib": "Rukun & Wajib",
+      "FAQ Umrah": "FAQ Umrah",
+      "Miqat & Peta": "Miqat & Peta",
+      "Audio Doa": "Audio Doa",
+      "Bookmark": "Penanda",
+      "Bahasa": "Bahasa",
+      "Alat jemaah": "Alat jemaah",
+      "Panduan utama": "Panduan utama",
+      "Rujukan pantas": "Referensi cepat",
+      "Disimpan pada peranti": "Disimpan di perangkat",
+      "Sebelum & semasa perjalanan": "Sebelum & selama perjalanan",
+      "Catatan peribadi": "Catatan pribadi",
+      "Paparan mesra jemaah": "Tampilan ramah jemaah"
+    }
+  }
+}

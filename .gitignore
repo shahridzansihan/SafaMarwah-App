@@ -1,0 +1,6 @@
+node_modules/
+dist/
+qa-screenshots/
+android-capacitor/node_modules/
+android-capacitor/www/
+android-capacitor/android/
