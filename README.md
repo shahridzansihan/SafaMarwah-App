@@ -56,3 +56,7 @@ Search groups results into guides, prayers, FAQ, references and articles, with p
 Arabic prayer text has an independent 80–200% size control on the prayer and step pages, with reset and saved preference (`sm-arabic-font`). General text size remains separate. The guide overview offers Resume last reading after a valid step is opened (`sm-last-guide-step`); this records reading only, not religious completion.
 
 The checklist preserves the ten original items and their `sm-phase-checks` state. Users can add, check and delete up to 100 personal items of 120 characters each (`sm-personal-checklist`); progress includes both lists. User text renders as plain text. These preferences and items belong to the current device/browser storage, are available offline, and do not sync between devices. Storage failures are shown rather than claiming a successful save.
+
+## Button appearance
+
+`src/styles/buttons.css` provides shared 48px minimum control height, 12px corners, 8px gaps, primary/outlined variants, square icon targets and consistent focus/disabled states. It is loaded after the retained legacy presentation rules. Tabs share equal columns and grow together when translated labels wrap; reading/navigation cards keep their content layout. Arabic-size reset uses an icon with a localized accessible name.

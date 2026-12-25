@@ -1,0 +1,53 @@
+/* Shared control sizes and variants. Loaded after the retained presentation
+   stylesheet so older per-module rules cannot give equivalent buttons different
+   dimensions. Navigation cards and article tiles keep their content layouts. */
+:root{--sm-control-height:48px;--sm-control-radius:12px;--sm-control-gap:8px;--sm-control-green:#075443;--sm-control-cream:#fff9ed;--sm-control-border:#c9b887;--sm-control-focus:#d6b777}
+html body #root .app #main.main :is(.primary,.secondary,.sm-ilm-back-button,.sm-articles-link,.sm-offline-details button,.sm-arabic-control button,.sm-personal-checklist :where(li) button,.phase2-maplink,.tabs button,.step-tabs button,.phase3-lang button,.prayer-city-tabs button,.back,.sm-single-share,.sm-single-bookmark),
+html body #root .app .top.home-top :is(.settings-trigger,.toolbar button),
+html body #sm-search-modal :is(.sm-search-submit,.sm-search-close,.sm-search-suggestions button,.sm-search-categories button){
+  appearance:none!important;box-sizing:border-box!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:var(--sm-control-gap)!important;
+  min-height:var(--sm-control-height)!important;height:auto!important;max-height:none!important;padding:10px 16px!important;border:1px solid var(--sm-control-border)!important;border-radius:var(--sm-control-radius)!important;
+  background:var(--sm-control-cream)!important;color:var(--sm-control-green)!important;box-shadow:none!important;
+  font:700 calc(14px * var(--font-scale,1))/1.4 'Mulish',system-ui,sans-serif!important;letter-spacing:normal!important;text-align:center!important;text-decoration:none!important;white-space:normal!important;overflow-wrap:anywhere!important;
+  cursor:pointer;touch-action:manipulation;transition:background-color .15s ease,border-color .15s ease,opacity .15s ease;
+}
+html body #root .app #main.main :is(.primary,.tabs button.active,.step-tabs button.active,.phase3-lang button.active,.prayer-city-tabs button.active),
+html body #sm-search-modal :is(.sm-search-submit,.sm-search-categories button[aria-pressed=true]){background:var(--sm-control-green)!important;border-color:var(--sm-control-green)!important;color:var(--sm-control-cream)!important}
+/* Icon actions share one square hit area; text actions can grow for translated labels. */
+html body #root .app #main.main :is(.back,.sm-single-share,.sm-single-bookmark,.sm-arabic-control button),
+html body #root .app .top.home-top :is(.settings-trigger,.toolbar button),
+html body #sm-search-modal .sm-search-close{
+  width:var(--sm-control-height)!important;min-width:var(--sm-control-height)!important;max-width:var(--sm-control-height)!important;height:var(--sm-control-height)!important;flex:0 0 var(--sm-control-height)!important;padding:0!important;font-size:20px!important;
+}
+html body #root .app .top.home-top .settings-trigger span{display:none!important}
+html body #root .app .top.home-top .toolbar{gap:var(--sm-control-gap)!important;max-width:calc(100vw - 24px);box-sizing:border-box}
+html body #root .app #main.main .navbtns.sm-step-navigation{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:var(--sm-control-gap)!important}
+html body #root .app #main.main .navbtns.sm-step-navigation>button{width:100%!important;min-width:0!important;max-width:none!important;flex:1 1 0!important;min-height:var(--sm-control-height)!important;font-size:24px!important;line-height:1!important;padding:10px 16px!important}
+html body #root .app #main.main :is(.tabs,.step-tabs){display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:var(--sm-control-gap)!important}
+html body #root .app #main.main :is(.tabs,.step-tabs)>button{width:100%!important;min-width:0!important;margin:0!important;padding:10px 8px!important}
+html body #root .app #main.main .phase3-lang{display:grid!important;grid-template-columns:1fr!important;gap:var(--sm-control-gap)!important}
+html body #root .app #main.main .phase3-lang>button{width:100%!important;margin:0!important}
+html body #root .app #main.main .sm-arabic-control{gap:var(--sm-control-gap);border-color:var(--sm-control-border)}
+html body #root .app #main.main .sm-arabic-control>span{flex:1 0 100%;margin:0 0 2px}
+html body #root .app #main.main .sm-arabic-control output{min-width:60px;text-align:center;font-variant-numeric:tabular-nums}
+html body #root .app #main.main .sm-personal-add :is(input,button){min-height:var(--sm-control-height)!important;border-radius:var(--sm-control-radius)!important;box-sizing:border-box}
+html body #root .app #main.main .sm-personal-add button{min-width:88px!important}
+html body #root .app #main.main .sm-personal-checklist li button{min-width:88px!important;color:#8e302c!important}
+html body #root .app #main.main .phase2-maplink{max-width:100%!important}
+/* The bookmark previously had a 27px target and could crowd author metadata. */
+html body #root .app #main.main :is(#sm-articles-home,#sm-articles-content,#sm-articles-results) .sm-home-editorial-card .sm-home-bookmark{
+  box-sizing:border-box!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  width:var(--sm-control-height)!important;min-width:var(--sm-control-height)!important;height:var(--sm-control-height)!important;padding:0!important;
+  border:1px solid var(--sm-control-border)!important;border-radius:var(--sm-control-radius)!important;background:var(--sm-control-cream)!important;color:var(--sm-control-green)!important;box-shadow:none!important;
+}
+html body #root .app #main.main :is(#sm-articles-home,#sm-articles-content,#sm-articles-results) .sm-home-editorial-card .sm-article-meta{padding-right:48px!important}
+html body #root .app #main.main .prayer-city-tabs{gap:var(--sm-control-gap)!important;border:0!important;padding:0!important;background:transparent!important;flex-wrap:wrap}
+html body #sm-search-modal .sm-search-categories button{font-size:calc(13px * var(--font-scale,1))!important;padding:10px 12px!important}
+html body #sm-search-modal .sm-react-search-results button{min-height:var(--sm-control-height);border-radius:var(--sm-control-radius);box-sizing:border-box}
+html body :is(#root,#sm-search-modal) :is(button,a.phase2-maplink):focus-visible{outline:3px solid var(--sm-control-focus)!important;outline-offset:3px!important}
+html body :is(#root,#sm-search-modal) button:disabled{opacity:.5!important;cursor:not-allowed!important;transform:none!important}
+@media(hover:hover){html body :is(#root,#sm-search-modal) button:not(:disabled):hover{filter:brightness(.96)}}
+@media(min-width:768px){html body #root .app #main.main .phase3-lang{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(prefers-reduced-motion:reduce){html body :is(#root,#sm-search-modal) button{transition:none!important}}
+
+html body #root .app .bottom :is(.sm-tablet-menu-toggle,.sm-tablet-search-toggle){box-sizing:border-box!important;min-width:var(--sm-control-height)!important;width:var(--sm-control-height)!important;min-height:var(--sm-control-height)!important;height:var(--sm-control-height)!important;padding:0!important;border:1px solid var(--sm-control-border)!important;border-radius:var(--sm-control-radius)!important;background:var(--sm-control-cream)!important;color:var(--sm-control-green)!important;font:700 20px/1 'Mulish',system-ui,sans-serif!important}
