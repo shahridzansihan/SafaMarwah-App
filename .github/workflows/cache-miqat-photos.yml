@@ -15,7 +15,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p assets/miqat
+          mkdir -p public/assets/miqat
           python3 - <<'PY'
           import urllib.request,urllib.parse,os
           files={
@@ -33,7 +33,7 @@ jobs:
                       data=r.read(3500000)
                       mime=r.headers.get('Content-Type','')
                   if not data.startswith(bytes.fromhex('ffd8ff')): raise ValueError('Not JPEG: '+mime)
-                  with open('assets/miqat/'+dest,'wb') as f:f.write(data)
+                  with open('public/assets/miqat/'+dest,'wb') as f:f.write(data)
                   print('Saved',dest,len(data))
               except Exception as exc:
                   print('SKIPPED',filename,repr(exc))
@@ -42,7 +42,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/miqat/
+          git add public/assets/miqat/
           if ! git diff --cached --quiet; then
             git commit -m "Cache Wikimedia Miqat photos locally for offline access"
             git push

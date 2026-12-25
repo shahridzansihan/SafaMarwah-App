@@ -1,1 +1,44 @@
-# SafaMarwah-App
+# SafaMarwah Umrah Companion
+
+One React application, built from the repository root, supplies both the website and the Android APK. There is no second `v2-react` application in this branch.
+
+## Develop and verify
+
+Use Node.js 22.12+ (Node 24 also works).
+
+```sh
+npm ci
+npm run dev
+npm run build
+npm --prefix android-capacitor run prepare:web
+npx playwright install --with-deps chromium
+npm test
+```
+
+`npm run build` writes `dist/` and generates a versioned service worker caching the actual React bundles, app images and five Miqat photographs. Hash navigation works on static hosting and in the Android offline snapshot. Public Blogger articles and prayer APIs still require internet; cached prayer times are labelled with their date.
+
+## Source
+
+- `src/App.jsx`: React navigation, shared preferences and app shell.
+- `src/pages/`: Umrah steps, prayers, checklist, FAQ, Miqat, religious reference topics, language and articles.
+- `src/components/`: shared rendering, search, prayer times and banners.
+- `src/data/content.json`: original Malay/English/Indonesian content and dictionaries from the published `main` app.
+- `src/data/presentation.json`: established static home/header/footer markup, rendered as React elements with explicit event handlers. The strings are content, not executable scripts.
+- `src/styles/`: the established responsive design cascade plus small React additions.
+- `public/`: shared images, PWA manifest and custom domain.
+
+The active inventory matches the previous `main` menu: eight Umrah steps, eleven supplications, ten checklist items, eight FAQs, five Miqat locations, four religious reference topics, three languages, prayer times and Blogger articles. Removed digital-card, SOS, tawaf/saie-counter, notes, calendar, reminder, audio-player and backup modules are not reintroduced. Bookmarks on article cards remain available.
+
+Existing local preference, checklist, prayer-cache and article-bookmark keys are preserved. No Supabase, login, agency-management or tracking integration is implied by this conversion.
+
+## Website deployment
+
+Publish the contents of `dist/`, never the source root. Before merging the migration, configure **Settings → Pages → Build and deployment → Source: GitHub Actions**. The `Deploy SafaMarwah React` workflow deploys only `main` to the existing domain `app.safamarwah.my`. A preview branch cannot run the production deploy job. Keep the previous commit/tag as rollback history rather than maintaining a second editable app.
+
+## Android
+
+See `android-capacitor/README.md`. The wrapper tries the live domain first and falls back after the origin-checked handshake fails. Its `offline.html`, JS and CSS come from the exact same `dist/` as the website. Rebuild/reinstall to update the bundled offline version. Debug APK build success does not replace testing the hybrid frame and native layout on an Android device.
+
+## Migration reference
+
+Source baseline: commit `6999092c9b17ec28ab03c26aeae12a1bea961ba0` (25 October 2026). `qa/content-parity.mjs` verifies original content directly against that Git commit; `qa/react-app.spec.cjs` tests the published menu and its interactions, responsive bounds, storage, sanitized article rendering, production offline cache and identical Android/web bundles.
