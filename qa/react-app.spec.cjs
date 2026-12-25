@@ -8,8 +8,10 @@ const root = path.resolve('dist');
 const mime = {'.html': 'text/html', '.js': 'application/javascript', '.css': 'text/css', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg'};
 const server = http.createServer((req, res) => {
   const relative = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
-  const file = path.resolve(root, '.' + (relative === '/' ? '/index.html' : relative));
-  if (!file.startsWith(root + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {res.writeHead(404).end(); return;}
+  const selectedRoot = relative.startsWith('/native/') ? path.resolve('android-capacitor/www') : root;
+  const pathname = relative.startsWith('/native/') ? relative.slice('/native'.length) : relative;
+  const file = path.resolve(selectedRoot, '.' + (pathname === '/' ? '/index.html' : pathname));
+  if (!file.startsWith(selectedRoot + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {res.writeHead(404).end(); return;}
   res.setHeader('Content-Type', mime[path.extname(file)] || 'application/octet-stream');
   res.setHeader('Cache-Control', 'no-cache');
   fs.createReadStream(file).pipe(res);
@@ -48,10 +50,12 @@ async function open(page, base, route, selector) {
     for (const size of sizes) {
       const context = await browser.newContext({viewport: {width: size.width, height: size.height}, serviceWorkers: 'block'});
       const page = await context.newPage();
-      const errors = [];
+      const errors = [], scripts = [];
+      page.on('request', request => {if (request.resourceType() === 'script') scripts.push(request.url());});
       page.on('pageerror', error => errors.push(error.message));
       await fixtures(page, base);
       await open(page, base, 'home', '#sm-articles-home-grid .sm-home-editorial-card');
+      assert.equal(scripts.some(url => /\/(?:Search|Guides|References)-/.test(url)), false, 'Home must not eagerly request secondary pages or search');
       const menu = await page.locator('.dash-grid strong').allTextContents();
       assert.deepEqual(menu, ['Panduan', 'Doa & Zikir', 'Checklist', 'FAQ Umrah', 'Miqat & Peta', 'Rukun & Wajib Umrah', 'Bahasa']);
       assert.deepEqual(await page.locator('.bottom-inner button').allTextContents(), ['Utama', 'Panduan', 'Doa', 'Artikel']);
@@ -140,6 +144,25 @@ async function open(page, base, route, selector) {
       await page.locator('#sm-search-query').fill('miqat');
       await page.locator('.sm-react-search-results button').filter({hasText: 'Miqat & Peta'}).click();
       await page.locator('.sm-miqat-card').first().waitFor();
+      await open(page, base, 'home', '.sm53-hero');
+      await page.getByRole('button', {name: 'Cari panduan, doa atau artikel', exact: true}).click();
+      await page.locator('#sm-search-query').fill('akhirat dunia');
+      await page.locator('.sm-search-categories button').filter({hasText: 'Doa'}).click();
+      await page.locator('.sm-react-search-results button').filter({hasText: 'Kebaikan Dunia dan Akhirat'}).click();
+      await page.locator('#results .card').waitFor();
+      assert.equal(await page.locator('#results .card').count(), 1, 'Selecting a prayer search result should open that prayer');
+      await open(page, base, 'home', '.sm53-hero');
+      await page.getByRole('button', {name: 'Cari panduan, doa atau artikel', exact: true}).click();
+      await page.locator('#sm-search-query').fill('ربنا اتنا');
+      await page.locator('.sm-react-search-results button').filter({hasText: 'Kebaikan Dunia dan Akhirat'}).waitFor();
+      await page.locator('#sm-search-query').fill('tawaf');
+      await page.locator('.sm-search-categories button').filter({hasText: 'FAQ'}).click();
+      await page.locator('.sm-search-result-group').waitFor();
+      assert.equal(await page.locator('.sm-search-result-group').count(), 1);
+      await page.screenshot({path: `qa-screenshots/${size.name}-search.png`, fullPage: true});
+      await page.locator('.sm-search-result-group button').first().click();
+      await page.locator('#phase2-faq-results details[open]').waitFor();
+      assert.equal(await page.locator('#phase2-faq-results details').count(), 1, 'FAQ search should open the matching question');
       await open(page, base, 'articles', '#sm-articles-results .sm-article-tile');
       await page.locator('#sm-articles-results .sm-article-tile').first().click();
       await page.locator('.sm-single-title').waitFor();
@@ -163,15 +186,38 @@ async function open(page, base, route, selector) {
     await offlinePage.goto(base);
     await offlinePage.locator('.sm53-hero').waitFor();
     await offlinePage.evaluate(async () => {await navigator.serviceWorker.ready; if (!navigator.serviceWorker.controller) await new Promise(resolve => navigator.serviceWorker.addEventListener('controllerchange', resolve, {once: true}));});
+    await offlinePage.locator('[data-offline-state="ready"]').waitFor();
+    const manifest = JSON.parse(fs.readFileSync('dist/.vite/manifest.json', 'utf8'));
+    const guideFile = manifest['src/pages/Guides.jsx'].file;
+    await offlinePage.evaluate(async file => {
+      const cacheName = (await caches.keys()).find(name => name.startsWith('safamarwah-react-'));
+      await (await caches.open(cacheName)).delete(new URL(file, location.href));
+    }, guideFile);
+    await offlinePage.locator('.sm-offline-status summary').click();
+    await offlinePage.getByRole('button', {name: 'Semak semula', exact: true}).click();
+    await offlinePage.locator('[data-offline-state="incomplete"]').waitFor();
+    await offlinePage.getByRole('button', {name: 'Simpan panduan offline', exact: true}).click();
+    await offlinePage.locator('[data-offline-state="ready"]').waitFor();
     await offlineContext.setOffline(true);
     await offlinePage.reload();
     await offlinePage.locator('.sm53-hero').waitFor();
-    await offlinePage.locator('.dash-grid button').filter({hasText: 'Miqat & Peta'}).click();
+    await offlinePage.locator('[data-offline-state="ready"]').waitFor();
+    for (const [route, selector] of [['steps', '.steps .step'], ['dua', '#results .card'], ['faq', '#phase2-faq-results details'], ['ilm', '.sm-ilm-topic-list .step']]) {
+      await offlinePage.evaluate(route => {location.hash = '#' + route;}, route);
+      await offlinePage.locator(selector).first().waitFor();
+    }
+    await offlinePage.evaluate(() => {location.hash = '#miqat';});
     await offlinePage.locator('.sm-miqat-photo').first().waitFor();
     await offlinePage.waitForFunction(() => [...document.querySelectorAll('.sm-miqat-photo')].every(image => image.complete && image.naturalWidth > 0));
     await offlineContext.close();
-    console.log('PASS offline: React reload, navigation and five locally cached Miqat images');
+    console.log('PASS offline: truthful readiness, missing-chunk detection/repair, offline reload, lazy pages and five cached Miqat images');
 
+    const nativeContext = await browser.newContext({serviceWorkers: 'block'});
+    const nativePage = await nativeContext.newPage();
+    await fixtures(nativePage, base);
+    await nativePage.goto(base + '/native/offline.html');
+    await nativePage.locator('[data-offline-state="bundled"]').waitFor();
+    await nativeContext.close();
     const android = 'android-capacitor/www';
     assert.equal(fs.readFileSync(path.join(android, 'offline.html'), 'utf8'), fs.readFileSync('dist/index.html', 'utf8'));
     for (const filename of fs.readdirSync('dist/assets')) {

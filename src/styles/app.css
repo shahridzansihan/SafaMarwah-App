@@ -119,7 +119,7 @@ html{scroll-padding-top:12px}button{touch-action:manipulation}button:focus-visib
 .prayer-widget{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(145deg,#064a3b 0%,#086450 67%,#0c705c 100%)!important;border:1px solid #206f5b!important;border-radius:22px!important;box-shadow:0 12px 28px rgba(5,65,50,.15);padding:17px!important;margin:15px 0 22px!important;color:#f6f5ea}
 .prayer-widget:before{content:"";position:absolute;z-index:-1;right:-95px;top:-115px;width:260px;height:260px;border:1px solid rgba(255,255,255,.1);border-radius:50%;box-shadow:0 0 0 34px rgba(255,255,255,.025),0 0 0 70px rgba(255,255,255,.025)}
 .prayer-head{align-items:flex-start;margin-bottom:16px!important}.prayer-head h2{color:#fff!important;font-size:1.28rem!important;font-weight:750;letter-spacing:-.025em;margin:4px 0 3px!important}.prayer-eyebrow{color:#d9c38e!important;font-size:.61rem!important;letter-spacing:.13em!important}.prayer-zone{font-size:.7rem;color:#c4e0d5;display:block}.prayer-refresh{background:rgba(255,255,255,.13)!important;border:1px solid rgba(255,255,255,.24)!important;color:white!important;width:38px!important;height:38px!important;border-radius:12px!important}
-.prayer-cities{gap:10px!important}.prayer-city{background:rgba(255,255,255,.97)!important;border:1px solid rgba(255,255,255,.6)!important;border-radius:16px!important;padding:13px 12px!important;box-shadow:0 4px 12px rgba(0,0,0,.05);color:#25473c!important}.prayer-city h3{font-size:.88rem!important;font-weight:750!important;color:#0a5947!important;display:flex;align-items:center;gap:5px;margin-bottom:10px!important}.prayer-pin{font-size:.7rem;color:#bc9c5b}.prayer-next{background:#edf5ee;border-radius:11px;padding:10px 8px;min-height:75px!important;margin-bottom:11px!important}.prayer-next-label{font-size:.6rem!important;font-weight:800!important;letter-spacing:.02em;color:#487865!important;line-height:1.5}.prayer-next-time{font-size:clamp(1.45rem,5vw,1.95rem)!important;line-height:1.1!important;letter-spacing:-.04em;color:#075443!important;margin-top:3px;font-weight:800}.prayer-next-time small{font-size:.55rem;font-weight:700;letter-spacing:0;color:#6e8b7e}.prayer-times{gap:0!important}.prayer-times>div{padding:6px 1px;border-bottom:1px solid #edf0ea;font-size:.75rem!important;align-items:center;color:#536c60!important}.prayer-times>div:last-child{border-bottom:0}.prayer-times b{color:#1c4537!important;font-size:.77rem!important}.prayer-times .is-next{color:#07694f!important}.prayer-times .is-next b{color:#07694f!important}.prayer-date{font-size:.62rem!important;color:#77897e!important;margin-top:8px!important}.prayer-foot{color:#d2e6d8!important;margin:13px 2px 0!important;font-size:.68rem!important;line-height:1.55!important}.prayer-status{color:#567366!important}
+.prayer-cities{gap:10px!important}.prayer-city{background:rgba(255,255,255,.97)!important;border:1px solid rgba(255,255,255,.6)!important;border-radius:16px!important;padding:13px 12px!important;box-shadow:0 4px 12px rgba(0,0,0,.05);color:#25473c!important}.prayer-city h3{font-size:.88rem!important;font-weight:750!important;color:#0a5947!important;display:flex;align-items:center;gap:5px;margin-bottom:10px!important}.prayer-pin{font-size:.7rem;color:#bc9c5b}.prayer-next{background:#edf5ee;border-radius:11px;padding:10px 8px;min-height:75px!important;margin-bottom:11px!important}.prayer-next-label{font-size:.6rem!important;font-weight:800!important;letter-spacing:.02em;color:#487865!important;line-height:1.5}.prayer-next-time{font-size:clamp(1.45rem,5vw,1.95rem)!important;line-height:1.1!important;letter-spacing:-.04em;color:#075443!important;margin-top:3px;font-weight:800}.prayer-next-time small{font-size:.55rem;font-weight:700;letter-spacing:0;color:#6e8b7e}.prayer-times>div{padding:6px 1px;border-bottom:1px solid #edf0ea;font-size:.75rem!important;align-items:center;color:#536c60!important}.prayer-times b{color:#1c4537!important;font-size:.77rem!important}.prayer-times .is-next{color:#07694f!important}.prayer-times .is-next b{color:#07694f!important}.prayer-date{font-size:.62rem!important;color:#77897e!important;margin-top:8px!important}.prayer-foot{color:#d2e6d8!important;margin:13px 2px 0!important;font-size:.68rem!important;line-height:1.55!important}.prayer-status{color:#567366!important}
 .dash-section{margin:18px 0 22px!important}.dash-section-heading{margin-bottom:11px!important}.dash-section-heading h2{font-size:1.07rem!important;letter-spacing:-.02em}.dash-grid button{background:#fffefa!important;border:1px solid #e0e9df!important;border-radius:17px!important;box-shadow:0 3px 10px rgba(6,65,49,.04);min-height:96px!important;gap:8px!important;color:#164b3b!important}.dash-icon{background:#e9f3ed!important;color:#08654f!important;border-radius:13px!important;width:43px!important;height:43px!important}.bottom{box-shadow:0 -5px 22px rgba(16,57,42,.07)}.bottom button.active{color:#075443!important}.bottom button.active span{background:#e9f3ed;border-radius:11px;padding:2px 12px}
 .dark .prayer-widget{background:linear-gradient(145deg,#07392f,#075443)!important}.dark .prayer-city{background:#193a30!important;border-color:#3b6655!important}.dark .prayer-city h3,.dark .prayer-next-time,.dark .prayer-times b{color:#e4f1e9!important}.dark .prayer-next{background:#234c3e}.dark .prayer-next-label,.dark .prayer-times>div,.dark .prayer-date{color:#b4d0bf!important}.dark .prayer-times>div{border-color:#34594b}.dark .dash-grid button{background:#19352b!important;color:#e2f0e7!important;border-color:#3d6353!important}.dark .dash-icon{background:#285344!important;color:#dce9dd!important}
 @media(max-width:380px){.prayer-widget{padding:11px!important}.prayer-cities{gap:7px!important}.prayer-city{padding:10px 8px!important}.prayer-next{padding:8px 6px}.prayer-next-time{font-size:1.42rem!important}.prayer-next-label{font-size:.55rem!important}.prayer-times>div{font-size:.69rem!important}.prayer-times b{font-size:.7rem!important}.prayer-head h2{font-size:1.17rem!important}}
@@ -367,7 +367,6 @@ body,.app,.main{background:var(--sm50-dark)!important;color:#f8f1de!important}
 .sm50-quick button span{display:grid;place-items:center;width:58px;height:58px;border:1px solid #e3c68150;border-radius:50%;background:linear-gradient(145deg,#135b46,#06392e);box-shadow:0 7px 15px #0005;color:#edcf86;font-size:1.75rem}
 .sm50-quick button span.sm50-alert{background:linear-gradient(145deg,#bd5832,#74291b);color:#fff2d0;font-weight:800}
 .prayer-widget{background:linear-gradient(115deg,#115540,#05392f)!important;border:1px solid #c8a96866!important;color:#fff3db!important;border-radius:21px!important}
-.prayer-widget h2,.prayer-widget h3,.prayer-widget p,.prayer-widget span{color:inherit}
 .dash-section{margin:22px 0!important}
 .dash-section-heading h2,.dash-section-heading span,.home-mini-label,.home-mini-label span{color:#e9d29d!important}
 .dash-grid button{background:#f7f0df!important;color:#0b3329!important;border:1px solid #d6bd85!important;border-radius:16px!important;box-shadow:0 8px 17px #0003}
@@ -528,7 +527,6 @@ body:has(.sm53-hero) .app::before{content:"";position:absolute;top:0;left:0;righ
 body:has(.sm53-hero) .top.home-top{background:transparent!important;background-color:transparent!important;box-shadow:none!important;border:0!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 body:has(.sm53-hero) .main{background:transparent!important}
 body:has(.sm53-hero) .sm53-hero{background:transparent!important}
-body:has(.sm53-hero) .sm53-hero-photo{display:none!important}
 body:has(.sm53-hero) .sm53-hero-copy{background:transparent!important}
 @media(min-width:650px){body:has(.sm53-hero) .app::before{height:calc(75px + 430px)}}
 @media(max-width:380px){body:has(.sm53-hero) .app::before{height:calc(75px + 310px)}}
@@ -698,8 +696,6 @@ body:has(.sm53-hero) .sm63-editorial-panel .dash-grid .dash-icon{display:grid!im
 body:has(.sm53-hero) .sm63-editorial-panel .dash-grid .dash-icon svg{width:22px!important;height:22px!important;stroke-width:1.7!important}
 body:has(.sm53-hero) .sm63-editorial-panel .dash-grid .sm63-tile-copy{display:block!important;flex:0 1 auto!important;width:100%!important;min-width:0!important;line-height:1.12!important}
 body:has(.sm53-hero) .sm63-editorial-panel .dash-grid .sm63-tile-copy strong{display:block!important;font-size:clamp(.68rem,2.6vw,.81rem)!important;line-height:1.16!important;font-weight:600!important;color:#f6ecd5!important;white-space:normal!important}
-body:has(.sm53-hero) .sm63-editorial-panel .dash-grid .sm63-tile-copy small,
-body:has(.sm53-hero) .sm63-editorial-panel .dash-grid .sm63-chevron{display:none!important}
 body:has(.sm53-hero) .sm63-editorial-panel .dash-section:nth-of-type(2n) .dash-grid button:nth-child(3n) .dash-icon{background:linear-gradient(145deg,#a88a50,#786133)!important;color:#fff5d8!important}
 @media(max-width:370px){body:has(.sm53-hero) .sm63-editorial-panel .dash-section{padding:0 12px!important}body:has(.sm53-hero) .sm63-editorial-panel .dash-grid{gap:7px!important}body:has(.sm53-hero) .sm63-editorial-panel .dash-grid button{height:88px!important;min-height:88px!important;max-height:88px!important}}
 @media(min-width:700px){body:has(.sm53-hero) .sm63-editorial-panel .dash-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}body:has(.sm53-hero) .sm63-editorial-panel .dash-grid button{height:105px!important;min-height:105px!important;max-height:105px!important}}
@@ -728,8 +724,6 @@ body:has(.sm53-hero) .sm63-editorial-panel .dash-grid .sm63-tile-copy strong{
   white-space:normal!important;overflow:visible!important;overflow-wrap:anywhere!important;word-break:normal!important;
   -webkit-line-clamp:unset!important;line-clamp:unset!important;max-height:none!important;
 }
-body:has(.sm53-hero) .sm63-editorial-panel .dash-grid .sm63-tile-copy small,
-body:has(.sm53-hero) .sm63-editorial-panel .dash-grid .sm63-chevron{display:none!important}
 body:has(.sm53-hero) .sm63-editorial-panel .dash-section-heading h2,
 body:has(.sm53-hero) .sm63-editorial-panel .dash-section-heading span{white-space:normal!important;overflow-wrap:anywhere!important;max-height:none!important}
 @media(max-width:370px){body:has(.sm53-hero) .sm63-editorial-panel .dash-grid{gap:14px 5px!important}body:has(.sm53-hero) .sm63-editorial-panel .dash-grid .dash-icon{flex-basis:46px!important;width:46px!important;height:46px!important;min-width:46px!important;min-height:46px!important}body:has(.sm53-hero) .sm63-editorial-panel .dash-grid .sm63-tile-copy strong{font-size:.69rem!important}}
@@ -858,7 +852,6 @@ body:has(#nav-dua.active) .top.home-top::after{display:none!important}
 #main .sm50-page>:not(.back):not(.sm50-page-head){grid-column:1/-1!important}
 
 #main .sm50-page{row-gap:0!important}
-#main .sm50-page>.sm50-card-preview{margin-top:18px!important}
 
 #main .sm50-page>.sm50-card-preview{margin-top:36px!important}
 
@@ -886,8 +879,6 @@ body:has(#nav-dua.active) .top.home-top::after{display:none!important}
 }
 #main>.page-head,#main>.phase-header{align-items:center!important;gap:14px!important}
 #main>.sm50-page{column-gap:14px!important}
-
-:root{--sm-type-display:Georgia,'Times New Roman',serif;--sm-type-body:'Mulish',system-ui,-apple-system,'Segoe UI',sans-serif}
 .app,#main,.bottom,.top{font-family:var(--sm-type-body)!important}
 #main .page-head h1,#main .phase-header h1,#main .sm50-page-head,
 #main .section-title h2,#main .sm50-card-preview h2{
@@ -1107,20 +1098,12 @@ font-family:var(--sm-type-display)!important;line-height:1.3!important}
 font-family:'Noto Naskh Arabic','Amiri','Traditional Arabic',serif!important;letter-spacing:normal!important}
 
 #main .sm-article-reader .sm-reader-date{margin:12px 0 14px!important;line-height:1.4!important}
-#main .sm-article-reader #sm-article-body{margin-top:0!important;padding-top:0!important}
 #main .sm-article-reader #sm-article-body>:first-child{margin-top:0!important;padding-top:0!important}
 #main .sm-article-reader #sm-article-body>:first-child img,
 #main .sm-article-reader #sm-article-body>:first-child figure,
 #main .sm-article-reader #sm-article-body>:first-child .separator{margin-top:0!important}
-
-:root{--sm-page-gutter:16px}
 @media(min-width:768px){:root{--sm-page-gutter:20px}}
 @media(min-width:1100px){:root{--sm-page-gutter:24px}}
-html body .app #main.main,
-html body:has(.sm53-hero) .app #main.main{
-padding-left:var(--sm-page-gutter)!important;
-padding-right:var(--sm-page-gutter)!important;
-box-sizing:border-box!important}
 html body .app #main #sm-articles-content{
 padding-left:0!important;padding-right:0!important;box-sizing:border-box!important}
 

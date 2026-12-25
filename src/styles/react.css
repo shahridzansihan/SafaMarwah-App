@@ -9,3 +9,36 @@ html.sm-native-android{background:#002b23}
 html.sm-native-android body:has(.sm53-hero) .app::before{top:calc(-1 * env(safe-area-inset-top,0px))!important;height:calc(max(100dvh,850px) + env(safe-area-inset-top,0px))!important}
 html.sm-native-android body:has(.sm53-hero) .top.home-top{padding-top:max(18px,env(safe-area-inset-top,24px))!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+/* Connection and confirmed offline availability, shared by every current module. */
+html body #main .sm-offline-status{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;box-sizing:border-box;width:calc(100% - 26px);max-width:1120px;margin:12px auto 18px;padding:12px 15px;border:1px solid #b9ccbd;border-radius:16px;background:#f5f5eb;color:#174639;font:inherit}
+.sm-offline-summary{display:flex;align-items:center;gap:10px;min-width:0;flex:1 1 200px}
+.sm-offline-summary strong{display:block;font-size:.83rem;line-height:1.45}
+.sm-offline-summary small{display:block;font-size:.72rem;line-height:1.5;color:#536e61;margin-top:2px}
+.sm-offline-icon{display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:#e9dfc6;color:#6b5427;font-weight:800}
+.sm-offline-icon.is-ready{background:#dcebdd;color:#075443}
+.sm-offline-status details{font-size:.76rem;max-width:100%}
+.sm-offline-status summary{cursor:pointer;font-weight:700;padding:7px 0;list-style-position:inside}
+.sm-offline-status details[open]{flex-basis:100%}
+.sm-offline-details{border-top:1px solid #ccd8cc;padding-top:7px;font-size:.82rem;line-height:1.65}
+.sm-offline-details p{margin:5px 0 8px}
+.sm-offline-details button{border:1px solid #9eb8a8;border-radius:10px;padding:8px 12px;color:#075443;background:#fffdf7;font:inherit;cursor:pointer}
+.dark #main .sm-offline-status{background:#17372e;color:#eff5ed;border-color:#527866}
+.dark .sm-offline-summary small{color:#bacdbf}
+.sm-page-loading{padding:25px 16px;text-align:center;min-height:120px;color:#527866}
+.sm-search-loading{position:fixed;z-index:10001;inset:25% 12px auto;max-width:460px;margin:auto;background:#fffdf7;color:#075443;border:1px solid #c8b477;border-radius:16px;padding:24px;box-shadow:0 12px 50px #001b1540}
+.sm-search-loading button{margin-left:15px;padding:8px 12px;border-radius:10px;border:1px solid #9eb8a8;background:#edf4ed;color:#075443}
+.sm-search-dialog{max-height:90dvh;overflow-y:auto;overscroll-behavior:contain}
+.sm-search-categories{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.sm-search-categories button{display:flex;gap:6px;align-items:center;border:1px solid #cad9cd;border-radius:20px;background:#fffefa;color:#235440;padding:7px 10px;font:inherit;font-size:.76rem;font-weight:600;line-height:1.3;cursor:pointer}
+.sm-search-categories button[aria-pressed=true]{background:#075443;color:#fffefa;border-color:#075443}
+.sm-search-categories button span{font-size:.7rem;opacity:.8}
+.sm-search-count,.sm-search-source-note{font-size:.76rem;line-height:1.55;color:#536e61}
+.sm-search-count{margin:10px 0 0}
+.sm-search-source-note{padding-top:8px;border-top:1px solid #dce5dd}
+.sm-search-result-group{display:grid;gap:7px;margin:0 0 9px}
+.sm-search-result-group h3{margin:4px 0;font-size:.83rem;color:#075443}
+.sm-search-result-group h3 span{color:#647c6b;font-weight:400}
+.sm-react-search-results .sm-search-see-all{font-size:.76rem;background:#edf4ed;padding:9px 12px}
+.sm-search-empty{font-size:.84rem;color:#536e61;line-height:1.6}
+@media(min-width:768px){html body #main .sm-offline-status{width:calc(100% - 48px)}html body #main .sm-offline-status.is-compact{width:100%}}
+@media(max-width:480px){.sm-search-dialog{max-height:88dvh;padding:20px 16px!important}.sm-search-categories{gap:6px}.sm-search-categories button{padding:7px 9px}.sm-search-dialog .sm-react-search-results{max-height:35dvh}.sm-offline-summary strong{font-size:.78rem}}

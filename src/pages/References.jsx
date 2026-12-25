@@ -1,6 +1,6 @@
 import React from 'react';
 import {useState} from 'react';
-import data from '../data/content.json';
+import data from '../generated/references.json';
 import {useApp} from '../lib/context';
 import {readJSON, saveValue} from '../lib/storage';
 import Banner from '../components/Banner';
@@ -21,13 +21,13 @@ export function Checklist() {
     <div className="notice sm-checklist-guide-note">{t('Senarai ini panduan umum. Keperluan dokumen dan perjalanan perlu disahkan dengan pihak berkaitan.')}</div>
   </>;
 }
-export function FAQ() {
+export function FAQ({index}) {
   const {language, t} = useApp();
-  const [query, setQuery] = useState('');
+  const [query, setQuery] = useState(() => (data.smFaqTranslations[language] || data.phase2Faq)[index]?.[0] || '');
   const questions = (data.smFaqTranslations[language] || data.phase2Faq).filter(item => item.join(' ').toLowerCase().includes(query.toLowerCase()));
   return <><Banner title="Soalan Lazim Umrah" subtitle="Jawapan ringkas untuk pembelajaran, bukan nasihat hukum khusus."/>
     <p className="muted">{t('Jawapan ringkas untuk pembelajaran, bukan nasihat hukum khusus.')}</p><input className="search" id="phase2-search" placeholder={t('Cari soalan atau jawapan...')} aria-label={t('Cari soalan lazim')} value={query} onChange={event => setQuery(event.target.value)}/>
-    <div id="phase2-faq-results">{questions.map(([question, answer]) => <details key={question} className="phase2-panel"><summary>{question}</summary><p>{answer}</p></details>)}{!questions.length && <p className="muted">{t('Tiada soalan sepadan.')}</p>}</div>
+    <div id="phase2-faq-results">{questions.map(([question, answer]) => <details key={question} className="phase2-panel" open={Number.isInteger(index) ? true : undefined}><summary>{question}</summary><p>{answer}</p></details>)}{!questions.length && <p className="muted">{t('Tiada soalan sepadan.')}</p>}</div>
     <div className="notice sm-faq-guide-note">{t('Jika berkaitan kesahan ibadah, dam atau masalah kesihatan, rujuk mutawif dan pihak berkelayakan.')}</div>
   </>;
 }

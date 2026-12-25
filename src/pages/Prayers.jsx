@@ -1,15 +1,16 @@
 import React from 'react';
-import {useState} from 'react';
+import {useEffect, useState} from 'react';
 import {useApp} from '../lib/context';
-import {getDuas} from '../lib/i18n';
+import {getDuas} from '../lib/prayers';
 
 export function DuaCard({dua}) {
   const {t} = useApp();
   return <article className="card"><span className="tag">{t(dua.group)}</span><h2 style={{marginTop: 12}}>{dua.title}</h2><div className="arabic" lang="ar">{dua.ar}</div><p className="translit">{dua.rumi}</p><p className="translation">{dua.ms}</p><p className="muted">{t('Rujukan:')} {dua.src}</p></article>;
 }
 export default function Prayers() {
-  const {language, t, navigate} = useApp();
-  const [query, setQuery] = useState('');
+  const {language, t, navigate, prayerSearch, setPrayerSearch} = useApp();
+  const [query, setQuery] = useState(prayerSearch);
+  useEffect(() => {if (prayerSearch) {setQuery(prayerSearch); setPrayerSearch('');}}, [prayerSearch, setPrayerSearch]);
   const [group, setGroup] = useState('Semua');
   const results = getDuas(language).filter(dua => (group === 'Semua' || dua.group === group) && [dua.title, dua.ms, dua.rumi, dua.ar].join(' ').toLocaleLowerCase().includes(query.toLocaleLowerCase()));
   return <>

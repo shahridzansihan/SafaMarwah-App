@@ -20,3 +20,13 @@ for (const statement of parse(source, {ecmaVersion: 'latest'}).body) {
 }
 assert.equal(wanted.size, 0, 'Missing content from baseline');
 console.log('PASS content parity: all 24 original content arrays/dictionaries match the published main baseline');
+
+const groups={guides:['steps','content','smContentEn','smContentId','smGuideStepsEn','smGuideStepsId'],prayers:['duas','smDuaTranslations'],references:['phaseChecklist','smFaqTranslations','phase2Faq','phase2Miqat','smIlmTopics']};
+for(const [name,keys] of Object.entries(groups)){
+ const generated=JSON.parse(fs.readFileSync(`src/generated/${name}.json`,'utf8'));
+ for(const key of keys)assert.deepEqual(generated[key],data[key],key+' missing from feature content');
+}
+const labelNames=['smExtraLabels','smI18n','smReligiousText','smDynamicText','smHomepageLabels','smGuideLabels','smPrayerPageLabels','smCoverageLabels','smArticleButtonLabels','smHomepageFullLabels'];
+const labels=JSON.parse(fs.readFileSync('src/generated/labels.json','utf8'));
+for(const language of ['en','id'])assert.deepEqual(labels[language],Object.assign({},...labelNames.map(name=>data[name]?.[language]||{})));
+console.log('PASS generated feature data and translation dictionaries preserve all original values');
